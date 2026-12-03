@@ -1,0 +1,72 @@
+/* Login Options Row: Remember Me & Forgot Password */
+.form-options {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.78rem;
+  color: #a1a1aa;
+  margin-top: -0.2rem;
+}
+
+.remember-me {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  cursor: pointer;
+}
+
+.remember-me input[type="checkbox"] {
+  width: 14px;
+  height: 14px;
+  accent-color: #dc2626;
+  cursor: pointer;
+}
+
+.forgot-link {
+  color: #a1a1aa;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.forgot-link:hover {
+  color: #ffffff;
+}
+
+/* Stacked Full-Width Social Buttons */
+.social-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  margin-bottom: 1.25rem;
+}
+
+.social-btn {
+  width: 100%;
+  padding: 0.72rem 1rem;
+  border-radius: 6px;
+  border: 1px solid #27272a;
+  background: transparent;
+  color: #e4e4e7;
+  font-family: "Manrope", sans-serif;
+  font-size: 0.85rem;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.65rem;
+  cursor: pointer;
+  transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.social-btn:hover {
+  background: #18181b;
+  border-color: #3f3f46;
+}
+
+.google-icon {
+  color: #ea4335;
+}
+
+.facebook-icon {
+  color: #1877f2;
+}

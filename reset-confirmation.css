@@ -1,0 +1,45 @@
+/* Reset Password Email Confirmation Banner */
+.confirmation-banner {
+  background: #d8e2d8;
+  color: #27272a;
+  border-radius: 4px;
+  padding: 0.9rem 1.1rem;
+  margin-top: 1rem;
+  font-family: "Manrope", sans-serif;
+  font-size: 0.78rem;
+  line-height: 1.5;
+  font-weight: 500;
+}
+
+.confirmation-banner:not([hidden]) {
+  animation: confirmation-banner-in 0.35s ease-out;
+}
+
+.confirmation-banner span {
+  font-weight: 600;
+  color: #18181b;
+}
+
+.confirmation-prompt {
+  margin: 1.25rem 0 0.9rem;
+  color: #a1a1aa;
+  font-size: 0.82rem;
+}
+
+@keyframes confirmation-banner-in {
+  from {
+    opacity: 0;
+    transform: translateY(0.65rem);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .confirmation-banner:not([hidden]) {
+    animation: none;
+  }
+}

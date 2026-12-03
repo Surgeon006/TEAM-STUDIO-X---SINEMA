@@ -1,0 +1,303 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #121215;
+  color: #ffffff;
+  font-family: "Inter", sans-serif;
+}
+
+.page-wrapper {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+}
+
+.auth-frame {
+  width: 100%;
+  max-width: 1120px;
+  min-height: 680px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: #08080a;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65);
+}
+
+.poster-panel {
+  position: relative;
+  height: 100%;
+}
+
+.poster-panel img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.form-panel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2.5rem 2rem;
+}
+
+.form-card {
+  width: 100%;
+  max-width: 390px;
+}
+
+.brand {
+  text-align: center;
+  font-size: 1.45rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  margin-bottom: 2.25rem;
+}
+
+.brand span {
+  color: #e11d2b;
+}
+
+.heading h1 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 0.3rem;
+}
+
+.heading p {
+  color: #a1a1aa;
+  font-size: 0.85rem;
+  margin-bottom: 1.4rem;
+}
+
+.signup-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.name-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.85rem;
+}
+
+input {
+  width: 100%;
+  padding: 0.78rem 0.9rem;
+  border-radius: 6px;
+  border: 1px solid transparent;
+  background: #e4e4e7;
+  color: #18181b;
+  font-family: inherit;
+  font-size: 0.88rem;
+  outline: none;
+}
+
+input:focus {
+  border-color: #e11d2b;
+  background: #ffffff;
+}
+
+.input-with-icon {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.input-with-icon input {
+  padding-left: 2.4rem;
+  padding-right: 2.4rem;
+}
+
+.password-criteria {
+  display: grid;
+  gap: 0.3rem;
+  margin-top: -0.35rem;
+  list-style: none;
+  color: #a1a1aa;
+  font-size: 0.75rem;
+}
+
+.password-criteria li::before {
+  content: "○";
+  display: inline-block;
+  width: 1.1rem;
+}
+
+.password-criteria li.is-valid {
+  color: #4ade80;
+}
+
+.password-criteria li.is-valid::before {
+  content: "✓";
+}
+
+.left-icon {
+  position: absolute;
+  left: 0.85rem;
+  color: #71717a;
+  font-size: 0.9rem;
+  pointer-events: none;
+}
+
+.right-icon-btn {
+  position: absolute;
+  right: 0.85rem;
+  z-index: 1;
+  background: none;
+  border: none;
+  color: #71717a;
+  cursor: pointer;
+  font-size: 0.9rem;
+  line-height: 1;
+}
+
+.btn-primary {
+  display: block;
+  width: 100%;
+  margin-top: 0.4rem;
+  padding: 0.82rem;
+  border: none;
+  border-radius: 6px;
+  background: #dc2626;
+  color: #ffffff;
+  text-decoration: none;
+  
+  font-family: inherit;
+  font-weight: 500;
+  font-size: 0.9rem;
+  text-align: center;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.btn-primary:hover {
+  background: #b91c1c;
+}
+
+.divider {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  text-align: center;
+  color: #71717a;
+  font-size: 0.82rem;
+  margin: 0.9rem 0;
+}
+
+.divider::before,
+.divider::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: #3f3f46;
+}
+
+.social-row {
+  display: flex;
+  justify-content: center;
+  gap: 1.25rem;
+  margin-bottom: 1.15rem;
+}
+
+.social-row button {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: none;
+  background: #27272a;
+  color: #ffffff;
+  font-size: 0.95rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s ease;
+}
+
+.social-row button:hover {
+  background: #3f3f46;
+}
+
+.social-row button[aria-label="Continue with Apple"] {
+  background: #000000;
+}
+
+.social-row button[aria-label="Continue with Apple"]:hover {
+  background: #242424;
+}
+
+.social-row button[aria-label="Continue with Apple"] i {
+  color: #ffffff;
+}
+
+.social-row button[aria-label="Continue with Google"] {
+  background: #000000;
+}
+
+.social-row button[aria-label="Continue with Google"]:hover {
+  background: #242424;
+}
+
+.google-g {
+  display: inline-block;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1.05rem;
+  font-weight: 700;
+  line-height: 1;
+  background: conic-gradient(
+    from -45deg,
+    #4285f4 0deg 90deg,
+    #34a853 90deg 145deg,
+    #fbbc05 145deg 220deg,
+    #ea4335 220deg 300deg,
+    #4285f4 300deg 360deg
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.social-row button[aria-label="Continue with Facebook"] {
+  background: #1877f2;
+}
+
+.social-row button[aria-label="Continue with Facebook"]:hover {
+  background: #145dbf;
+}
+
+.social-row button[aria-label="Continue with Facebook"] i {
+  color: #ffffff;
+}
+
+.footer-text {
+  text-align: center;
+  font-size: 0.82rem;
+  color: #a1a1aa;
+}
+
+.footer-text a {
+  color: #ef4444;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+@media (max-width: 820px) {
+  .auth-frame {
+    grid-template-columns: 1fr;
+    min-height: auto;
+  }
+
+  .poster-panel {
+    height: 220px;
+  }
+}

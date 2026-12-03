@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SINEMA — Reset Password Confirmation</title>
+
+  <!-- Google Fonts: Poppins & Manrope -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+
+  <link rel="stylesheet" href="signup.css" />
+  <link rel="stylesheet" href="reset-confirmation.css" />
+</head>
+<body>
+  <main class="page-wrapper">
+    <div class="auth-frame">
+      <!-- Left Half: Poster Collage -->
+      <section class="poster-panel" aria-label="Movie showcase">
+        <img src="signup.png" alt="Classic and modern movie posters" />
+      </section>
+
+      <!-- Right Half: Reset Password Confirmation -->
+      <section class="form-panel">
+        <div class="form-card">
+          <div class="brand"><span><img src="logo.png" alt="Sinema Logo" /></span></div>
+
+          <div class="heading">
+            <h1>Reset Password</h1>
+          </div>
+
+          <div class="confirmation-banner" id="confirmationBanner" role="status" aria-live="polite" hidden>
+            Your reset password request has been sent to your registered email
+            <span id="confirmedEmail">the email address you entered</span>.
+            Please check your inbox and follow the instructions.
+          </div>
+
+          <p class="confirmation-prompt">Re-enter the same email address to confirm your reset request.</p>
+
+          <form id="confirmResetEmailForm" class="signup-form">
+            <div class="input-with-icon">
+              <i class="fa-regular fa-envelope left-icon"></i>
+              <input
+                type="email"
+                id="confirmResetEmail"
+                placeholder="example@gmail.com"
+                aria-label="Confirm your email"
+                autocomplete="email"
+                required
+              />
+            </div>
+
+            <button type="submit" class="btn-primary">Confirm email</button>
+          </form>
+
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script src="password.js"></script>
+</body>
+</html>

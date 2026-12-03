@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SINEMA — Login</title>
+
+  <!-- Google Fonts: Poppins & Manrope -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+
+  <link rel="stylesheet" href="signup.css" />
+  <link rel="stylesheet" href="login.css" />
+</head>
+<body>
+  <main class="page-wrapper">
+    <div class="auth-frame">
+      <!-- Left Half: Poster Collage -->
+      <section class="poster-panel" aria-label="Movie showcase">
+        <img src="signup.png" alt="Classic and modern movie posters" />
+      </section>
+
+      <!-- Right Half: Login Form -->
+      <section class="form-panel">
+        <div class="form-card">
+        <div class="brand"><span><img src="logo.png" alt="Sinema Logo" /></span></div>
+          <div class="heading">
+            <h1>Welcome Back!</h1>
+            <p>Login into your account</p>
+          </div>
+
+          <form class="signup-form">
+            <div class="input-with-icon">
+              <i class="fa-regular fa-envelope left-icon"></i>
+              <input type="email" placeholder="Email" aria-label="Email" required />
+            </div>
+
+            <div class="input-with-icon">
+              <i class="fa-solid fa-lock left-icon"></i>
+              <input type="password" id="loginPassword" placeholder="Password" aria-label="Password" required />
+              <button type="button" id="toggleLoginPassword" class="right-icon-btn" aria-label="Toggle password visibility">
+                <i class="fa-regular fa-eye-slash"></i>
+              </button>
+            </div>
+
+            <div class="form-options">
+              <label class="remember-me">
+                <input type="checkbox" />
+                <span>Remember me</span>
+              </label>
+              <a href="password-reset.html" class="forgot-link">Forgot Password?</a>
+            </div>
+
+            <button type="submit" class="btn-primary">Login</button>
+          </form>
+
+          <div class="divider">or</div>
+
+          <div class="social-stack">
+            <button type="button" class="social-btn">
+              <span class="google-g" aria-hidden="true">G</span>
+              <span>Continue with Google</span>
+            </button>
+            <button type="button" class="social-btn">
+              <i class="fa-brands fa-apple"></i>
+              <span>Continue with Apple</span>
+            </button>
+            <button type="button" class="social-btn">
+              <i class="fa-brands fa-facebook facebook-icon"></i>
+              <span>Continue with Facebook</span>
+            </button>
+          </div>
+
+          <p class="footer-text">
+            Don't have an account? <a href="signup.html">Sign Up</a>
+          </p>
+        </div>
+      </section>
+    </div>
+  </main>
+  <script src="login.js"></script>
+</body>
+</html>
