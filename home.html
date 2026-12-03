@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SINEMA — Home</title>
+
+  <!-- Google Fonts: Poppins & Manrope -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+
+  <link rel="stylesheet" href="home.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-left">
+      <a href="home.html" class="brand"><span><img src="logo.png" alt="Sinema Logo" /></span></a>
+    </div>
+
+    <nav class="nav-links" aria-label="Primary navigation">
+      <a href="home.html" class="active" aria-current="page">HOME</a>
+      <a href="#movies">MOVIES</a>
+      <a href="#live">LIVE</a>
+      <a href="login.html">YOU</a>
+    </nav>
+
+    <div class="topbar-right">
+      <div class="search-bar">
+        <button id="searchToggle" class="search-toggle" type="button" aria-label="Open search" aria-expanded="false" aria-controls="contentSearch">
+          <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+        </button>
+        <input id="contentSearch" type="search" placeholder="Search titles" aria-label="Search titles" tabindex="-1" />
+      </div>
+      <span class="user-greeting">Hi, Victor</span>
+    </div>
+  </header>
+
+  <main class="feed-main">
+    <!-- Hero Spotlight -->
+    <section class="hero-banner" aria-label="Featured title">
+      <img src="blackwidow.png" alt="Black Widow featured spotlight" class="hero-img" />
+      <div class="hero-overlay">
+        <h1>BLACK WIDOW</h1>
+        <div class="hero-meta" aria-label="Black Widow details">
+          <span class="rating-badge" aria-label="IMDb rating: 6.6 out of 10">
+            <span>6.6</span>
+            <i class="fa-solid fa-star" aria-hidden="true"></i>
+          </span>
+          <span>2021</span>
+          <span>PG-13</span>
+          <span>English</span>
+          <span>2h 14m</span>
+        </div>
+        <p>
+          Natasha Romanoff confronts the secrets of her past as she reunites with familiar faces and faces the dangerous organisation that shaped her into a deadly assassin. A mission of redemption, family and unfinished business awaits.
+        </p>
+        <div class="hero-actions">
+          <button type="button" class="btn-primary">
+            <i class="fa-solid fa-play"></i> Watch Now
+          </button>
+          <button type="button" class="btn-secondary">
+            <i class="fa-solid fa-plus"></i> My List
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <p id="searchEmptyState" class="search-empty-state" role="status" hidden>
+      No titles match your search.
+    </p>
+
+    <!-- Coming Soon -->
+    <section class="shelf-section" data-shelf>
+      <div class="shelf-header">
+        <h2>Coming Soon</h2>
+        <div class="shelf-controls">
+          <button type="button" class="scroll-btn prev-btn" aria-label="Scroll left"><i class="fa-solid fa-chevron-left"></i></button>
+          <button type="button" class="scroll-btn next-btn" aria-label="Scroll right"><i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+      </div>
+      <div class="horizontal-track" aria-label="Coming soon titles" tabindex="0">
+        <article class="media-card">
+          <img src="spiderman.png" alt="Coming soon title 1" />
+          <p class="card-title">Coming Soon 1</p>
+        </article>
+        <article class="media-card">
+          <img src="Avengers.png" alt="Coming soon title 2" />
+          <p class="card-title">Coming Soon 2</p>
+        </article>
+        <article class="media-card">
+          <img src="Devil.png" alt="Coming soon title 3" />
+          <p class="card-title">Coming Soon 3</p>
+        </article>
+        <article class="media-card">
+          <img src="Frame 27.png" alt="Coming soon title 4" />
+          <p class="card-title">Coming Soon 4</p>
+        </article>
+        <article class="media-card">
+          <img src="assets/coming-soon-5.jpg" alt="Coming soon title 5" />
+          <p class="card-title">Coming Soon 5</p>
+        </article>
+        <article class="media-card">
+          <img src="assets/coming-soon-6.jpg" alt="Coming soon title 6" />
+          <p class="card-title">Coming Soon 6</p>
+        </article>
+        <article class="media-card">
+          <img src="assets/coming-soon-7.jpg" alt="Coming soon title 7" />
+          <p class="card-title">Coming Soon 7</p>
+        </article>
+        <article class="media-card">
+          <img src="assets/coming-soon-8.jpg" alt="Coming soon title 8" />
+          <p class="card-title">Coming Soon 8</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Continue Watching -->
+    <section class="shelf-section" data-shelf>
+      <div class="shelf-header">
+        <h2>Continue Watching</h2>
+        <div class="shelf-controls">
+          <button type="button" class="scroll-btn prev-btn" aria-label="Scroll left"><i class="fa-solid fa-chevron-left"></i></button>
+          <button type="button" class="scroll-btn next-btn" aria-label="Scroll right"><i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+      </div>
+      <div class="horizontal-track">
+        <article class="media-card">
+          <img src="Frame 17.png" alt="Continue Watching 1" />
+          <div class="progress-bar"><span style="width: 65%;"></span></div>
+          <p class="card-title">Nightfall Protocol</p>
+        </article>
+        <article class="media-card">
+          <img src="Frame 18.png" alt="Continue Watching 2" />
+          <div class="progress-bar"><span style="width: 30%;"></span></div>
+          <p class="card-title">Red Horizon</p>
+        </article>
+        <article class="media-card">
+          <img src="Frame 19.png" alt="Continue Watching 3" />
+          <div class="progress-bar"><span style="width: 80%;"></span></div>
+          <p class="card-title">The Last Signal</p>
+        </article>
+        <article class="media-card">
+          <img src="Frame 20.png" alt="Continue Watching 4" />
+          <div class="progress-bar"><span style="width: 45%;"></span></div>
+          <p class="card-title">Shadow District</p>
+        </article>
+        <article class="media-card">
+          <img src="assets/thumb-5.jpg" alt="Continue Watching 5" />
+          <div class="progress-bar"><span style="width: 55%;"></span></div>
+          <p class="card-title">Echoes of Steel</p>
+        </article>
+        <article class="media-card">
+          <img src="assets/thumb-43.jpg" alt="Continue Watching 6" />
+          <div class="progress-bar"><span style="width: 20%;"></span></div>
+          <p class="card-title">Silver Meridian</p>
+        </article>
+        <article class="media-card">
+          <img src="assets/thumb-61.jpg" alt="Continue Watching 7" />
+          <div class="progress-bar"><span style="width: 10%;"></span></div>
+          <p class="card-title">Farpoint</p>
+        </article>
+        <article class="media-card">
+          <img src="assets/thumb-62.jpg" alt="Continue Watching 8" />
+          <div class="progress-bar"><span style="width: 35%;"></span></div>
+          <p class="card-title">Last Departure</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Trending - Top 10 TV Shows Today -->
+    <section class="shelf-section" id="tv-shows" data-shelf>
+      <div class="shelf-header">
+        <h2>Trending - Top 10 TV Shows Today</h2>
+        <div class="shelf-controls">
+          <button type="button" class="scroll-btn prev-btn" aria-label="Scroll left"><i class="fa-solid fa-chevron-left"></i></button>
+          <button type="button" class="scroll-btn next-btn" aria-label="Scroll right"><i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+      </div>
+      <div class="horizontal-track">
+        <article class="media-card">
+          <span class="rank-badge">1</span>
+          <img src="Body Show.png" alt="The Body Show" />
+          <p class="card-title">The Body Show</p>
+        </article>
+        <article class="media-card">
+          <span class="rank-badge">2</span>
+          <img src="Frame 18 (1).png" alt="Show 2" />
+          <p class="card-title">Crown of Ash</p>
+        </article>
+        <article class="media-card">
+          <span class="rank-badge">3</span>
+          <img src="Frame 19.png" alt="Show 3" />
+          <p class="card-title">Silent Witness</p>
+        </article>
+        <article class="media-card">
+          <span class="rank-badge">4</span>
+          <img src="Frame 20.png" alt="Show 4" />
+          <p class="card-title">Midnight Verdict</p>
+        </article>
+        <article class="media-card">
+          <span class="rank-badge">5</span>
+          <img src="assets/thumb-10.jpg" alt="Show 5" />
+          <p class="card-title">Velocity Nine</p>
+        </article>
+        <article class="media-card">
+          <span class="rank-badge">6</span>
+          <img src="assets/thumb-44.jpg" alt="Show 6" />
+          <p class="card-title">The Ember Case</p>
+        </article>
+        <article class="media-card">
+          <span class="rank-badge">7</span>
+          <img src="assets/thumb-63.jpg" alt="Show 7" />
+          <p class="card-title">Northstar</p>
+        </article>
+        <article class="media-card">
+          <span class="rank-badge">8</span>
+          <img src="assets/thumb-64.jpg" alt="Show 8" />
+          <p class="card-title">The Amber Room</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Today's Top Picks for You -->
+    <section class="shelf-section" id="movies" data-shelf>
+      <div class="shelf-header">
+        <h2>Today's Top Picks for You</h2>
+        <div class="shelf-controls">
+          <button type="button" class="scroll-btn prev-btn" aria-label="Scroll left"><i class="fa-solid fa-chevron-left"></i></button>
+          <button type="button" class="scroll-btn next-btn" aria-label="Scroll right"><i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+      </div>
+      <div class="horizontal-track">
+        <article class="media-card">
+          <img src="Frame 17 (1).png" alt="Pick 1" />
+          <p class="card-title">Crimson Tide</p>
+        </article>
+        <article class="media-card">
+          <img src="Frame 18 (2).png" alt="Pick 2" />
+          <p class="card-title">Glass Citadel</p>
+        </article>
+        <article class="media-card">
+          <img src="Frame 19 (1).png" alt="Pick 3" />
+          <p class="card-title">Broken Compass</p>
+        </article>
+        <article class="media-card">
+          <img src="assets/thumb-14.jpg" alt="Pick 4" />
+          <p class="card-title">Aftershock</p>
+        </article>
+        <article class="media-card">
+          <img src="assets/thumb-45.jpg" alt="Pick 5" />
+          <p class="card-title">The Quiet Signal</p>
+        </article>
+        <article class="media-card">
+          <img src="assets/thumb-46.jpg" alt="Pick 6" />
+          <p class="card-title">Orbit of Ash</p>
+        </article>
+        <article class="media-card">
+          <img src="assets/thumb-65.jpg" alt="Pick 7" />
+          <p class="card-title">Skyline Drift</p>
+        </article>
+        <article class="media-card">
+          <img src="assets/thumb-66.jpg" alt="Pick 8" />
+          <p class="card-title">The Glass Divide</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- From the Community -->
+    <section class="shelf-section" id="community" data-shelf>
+      <div class="shelf-header">
+        <h2>From the community</h2>
+        <div class="shelf-controls">
+          <button type="button" class="scroll-btn prev-btn" aria-label="Scroll left"><i class="fa-solid fa-chevron-left"></i></button>
+          <button type="button" class="scroll-btn next-btn" aria-label="Scroll right"><i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+      </div>
+      <div class="horizontal-track community-track">
+        <article class="community-card">
+          <img src="assets/comm-1.jpg" alt="Community post 1" class="community-thumb" />
+          <div class="community-body">
+            <h3>Squad Review: Watch Party Discussion</h3>
+            <p>Highlights, favorite scenes, and ratings from members of the community.</p>
+            <div class="community-meta">
+              <span><i class="fa-regular fa-comment"></i> 142</span>
+              <span><i class="fa-regular fa-heart"></i> 890</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="community-card">
+          <img src="assets/comm-2.jpg" alt="Community post 2" class="community-thumb" />
+          <div class="community-body">
+            <h3>Game Breakdown Discussion</h3>
+            <p>Ranking every round by tension, strategy, and standout moments.</p>
+            <div class="community-meta">
+              <span><i class="fa-regular fa-comment"></i> 98</span>
+              <span><i class="fa-regular fa-heart"></i> 645</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="community-card">
+          <img src="assets/comm-3.jpg" alt="Community post 3" class="community-thumb" />
+          <div class="community-body">
+            <h3>Scene Spotlight & Frame Notes</h3>
+            <p>Visual notes and pacing takeaways shared by viewers this week.</p>
+            <div class="community-meta">
+              <span><i class="fa-regular fa-comment"></i> 64</span>
+              <span><i class="fa-regular fa-heart"></i> 512</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="community-card">
+          <img src="assets/comm-4.jpg" alt="Community post 4" class="community-thumb" />
+          <div class="community-body">
+            <h3>Hidden Details: Episode Four</h3>
+            <p>Members share the small clues that changed how they saw the story.</p>
+            <div class="community-meta">
+              <span><i class="fa-regular fa-comment"></i> 52</span>
+              <span><i class="fa-regular fa-heart"></i> 318</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="community-card">
+          <img src="assets/comm-5.jpg" alt="Community post 5" class="community-thumb" />
+          <div class="community-body">
+            <h3>What Makes a Great Finale?</h3>
+            <p>A community discussion about endings that stay with you.</p>
+            <div class="community-meta">
+              <span><i class="fa-regular fa-comment"></i> 39</span>
+              <span><i class="fa-regular fa-heart"></i> 241</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="community-card">
+          <img src="assets/comm-6.jpg" alt="Community post 6" class="community-thumb" />
+          <div class="community-body">
+            <h3>Favorite Scenes This Month</h3>
+            <p>Share the moments that made you pause, rewind, or watch again.</p>
+            <div class="community-meta">
+              <span><i class="fa-regular fa-comment"></i> 47</span>
+              <span><i class="fa-regular fa-heart"></i> 286</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="community-card">
+          <img src="assets/comm-7.jpg" alt="Community post 7" class="community-thumb" />
+          <div class="community-body">
+            <h3>What Are You Watching Next?</h3>
+            <p>Get recommendations from other members of the community.</p>
+            <div class="community-meta">
+              <span><i class="fa-regular fa-comment"></i> 31</span>
+              <span><i class="fa-regular fa-heart"></i> 193</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="community-card">
+          <img src="assets/comm-8.jpg" alt="Community post 8" class="community-thumb" />
+          <div class="community-body">
+            <h3>Behind the Story</h3>
+            <p>Talk through the twists, themes, and details worth revisiting.</p>
+            <div class="community-meta">
+              <span><i class="fa-regular fa-comment"></i> 24</span>
+              <span><i class="fa-regular fa-heart"></i> 167</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- My List -->
+    <section class="shelf-section" data-shelf>
+      <div class="shelf-header">
+        <h2>My List</h2>
+        <div class="shelf-controls">
+          <button type="button" class="scroll-btn prev-btn" aria-label="Scroll left"><i class="fa-solid fa-chevron-left"></i></button>
+          <button type="button" class="scroll-btn next-btn" aria-label="Scroll right"><i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+      </div>
+      <div class="horizontal-track">
+        <article class="media-card">
+          <img src="assets/thumb-15.jpg" alt="Alice" />
+          <p class="card-title">Alice</p>
+        </article>
+        <article class="media-card">
+          <img src="assets/thumb-16.jpg" alt="Night Watch" />
+          <p class="card-title">Night Watch</p>
+        </article>
+        <article class="media-card">
+          <img src="assets/thumb-17.jpg" alt="Iron Veil" />
+          <p class="card-title">Iron Veil</p>
+        </article>
+        <article class="media-card">
+          <img src="assets/thumb-18.jpg" alt="Solstice" />
+          <p class="card-title">Solstice</p>
+        </article>
+        <article class="media-card">
+          <img src="assets/thumb-47.jpg" alt="The Blue Archive" />
+          <p class="card-title">The Blue Archive</p>
+        </article>
+        <article class="media-card">
+          <img src="assets/thumb-48.jpg" alt="After the Storm" />
+          <p class="card-title">After the Storm</p>
+        </article>
+        <article class="media-card">
+          <img src="assets/thumb-67.jpg" alt="Emberfall" />
+          <p class="card-title">Emberfall</p>
+        </article>
+        <article class="media-card">
+          <img src="assets/thumb-68.jpg" alt="Winter's Edge" />
+          <p class="card-title">Winter's Edge</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- New on Sinema -->
+    <section class="shelf-section" data-shelf>
+      <div class="shelf-header">
+        <h2>New on Sinema</h2>
+        <div class="shelf-controls">
+          <button type="button" class="scroll-btn prev-btn" aria-label="Scroll left"><i class="fa-solid fa-chevron-left"></i></button>
+          <button type="button" class="scroll-btn next-btn" aria-label="Scroll right"><i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+      </div>
+      <div class="horizontal-track">
+        <article class="media-card">
+          <img src="assets/thumb-19.jpg" alt="New 1" />
+          <p class="card-title">Neon Pulse</p>
+        </article>
+        <article class="media-card">
+          <img src="assets/thumb-20.jpg" alt="New 2" />
+          <p class="card-title">The Hollow Crown</p>
+        </article>
+        <article class="media-card">
+          <img src="assets/thumb-21.jpg" alt="New 3" />
+          <p class="card-title">Parallel Lines</p>
+        </article>
+        <article class="media-card">
+          <img src="assets/thumb-22.jpg" alt="New 4" />
+          <p class="card-title">Dark Harbor</p>
+        </article>
+        <article class="media-card">
+          <img src="assets/thumb-49.jpg" alt="New 5" />
+          <p class="card-title">Glass Harbor</p>
+        </article>
+        <article class="media-card">
+          <img src="assets/thumb-50.jpg" alt="New 6" />
+          <p class="card-title">The Hollow City</p>
+        </article>
+        <article class="media-card">
+          <img src="assets/thumb-69.jpg" alt="New 7" />
+          <p class="card-title">Ocean of Silence</p>
+        </article>
+        <article class="media-card">
+          <img src="assets/thumb-70.jpg" alt="New 8" />
+          <p class="card-title">Burning Bridges</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Live Now -->
+    <section class="shelf-section" id="live" data-shelf>
+      <div class="shelf-header">
+        <h2>Live Now</h2>
+        <div class="shelf-controls">
+          <button type="button" class="scroll-btn prev-btn" aria-label="Scroll left"><i class="fa-solid fa-chevron-left"></i></button>
+          <button type="button" class="scroll-btn next-btn" aria-label="Scroll right"><i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+      </div>
+      <div class="horizontal-track">
+        <article class="media-card">
+          <span class="live-tag">LIVE</span>
+          <img src="assets/thumb-23.jpg" alt="Live 1" />
+          <p class="card-title">Late Night Premiere Stream</p>
+        </article>
+        <article class="media-card">
+          <span class="live-tag">LIVE</span>
+          <img src="assets/thumb-24.jpg" alt="Live 2" />
+          <p class="card-title">Director Q&A Room</p>
+        </article>
+        <article class="media-card">
+          <span class="live-tag">LIVE</span>
+          <img src="assets/thumb-25.jpg" alt="Live 3" />
+          <p class="card-title">Action Marathon Channel</p>
+        </article>
+        <article class="media-card">
+          <span class="live-tag">LIVE</span>
+          <img src="assets/thumb-26.jpg" alt="Live 4" />
+          <p class="card-title">Indie Shorts Showcase</p>
+        </article>
+        <article class="media-card">
+          <span class="live-tag">LIVE</span>
+          <img src="assets/thumb-51.jpg" alt="Live 5" />
+          <p class="card-title">Behind the Lens Q&amp;A</p>
+        </article>
+        <article class="media-card">
+          <span class="live-tag">LIVE</span>
+          <img src="assets/thumb-52.jpg" alt="Live 6" />
+          <p class="card-title">Midnight Film Club</p>
+        </article>
+        <article class="media-card">
+          <span class="live-tag">LIVE</span>
+          <img src="assets/thumb-71.jpg" alt="Live 7" />
+          <p class="card-title">Open Mic Premiere</p>
+        </article>
+        <article class="media-card">
+          <span class="live-tag">LIVE</span>
+          <img src="assets/thumb-72.jpg" alt="Live 8" />
+          <p class="card-title">Cinema After Dark</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Upcoming Live Events -->
+    <section class="shelf-section" data-shelf>
+      <div class="shelf-header">
+        <h2>Upcoming Live Events</h2>
+        <div class="shelf-controls">
+          <button type="button" class="scroll-btn prev-btn" aria-label="Scroll left"><i class="fa-solid fa-chevron-left"></i></button>
+          <button type="button" class="scroll-btn next-btn" aria-label="Scroll right"><i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+      </div>
+      <div class="horizontal-track">
+        <article class="media-card">
+          <img src="assets/thumb-27.jpg" alt="Event 1" />
+          <p class="card-title">Friday Screening Night</p>
+        </article>
+        <article class="media-card">
+          <img src="assets/thumb-28.jpg" alt="Event 2" />
+          <p class="card-title">Sci-Fi Worldbuilding Panel</p>
+        </article>
+        <article class="media-card">
+          <img src="assets/thumb-29.jpg" alt="Event 3" />
+          <p class="card-title">Soundtrack Deep Dive</p>
+        </article>
+        <article class="media-card">
+          <img src="assets/thumb-30.jpg" alt="Event 4" />
+          <p class="card-title">Weekend Watch Party</p>
+        </article>
+        <article class="media-card">
+          <img src="assets/thumb-53.jpg" alt="Event 5" />
+          <p class="card-title">Autumn Story Lab</p>
+        </article>
+        <article class="media-card">
+          <img src="assets/thumb-54.jpg" alt="Event 6" />
+          <p class="card-title">Filmmaker Roundtable</p>
+        </article>
+        <article class="media-card">
+          <img src="assets/thumb-73.jpg" alt="Event 7" />
+          <p class="card-title">Documentary Showcase</p>
+        </article>
+        <article class="media-card">
+          <img src="assets/thumb-74.jpg" alt="Event 8" />
+          <p class="card-title">Script to Screen</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Popular in Nigeria -->
+    <section class="shelf-section" data-shelf>
+      <div class="shelf-header">
+        <h2>Popular in Nigeria</h2>
+        <div class="shelf-controls">
+          <button type="button" class="scroll-btn prev-btn" aria-label="Scroll left"><i class="fa-solid fa-chevron-left"></i></button>
+          <button type="button" class="scroll-btn next-btn" aria-label="Scroll right"><i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+      </div>
+      <div class="horizontal-track">
+        <article class="media-card">
+          <img src="assets/thumb-31.jpg" alt="Popular 1" />
+          <p class="card-title">Lagos After Dark</p>
+        </article>
+        <article class="media-card">
+          <img src="assets/thumb-32.jpg" alt="Popular 2" />
+          <p class="card-title">Eko Chronicles</p>
+        </article>
+        <article class="media-card">
+          <img src="assets/thumb-33.jpg" alt="Popular 3" />
+          <p class="card-title">Royal Bloodline</p>
+        </article>
+        <article class="media-card">
+          <img src="assets/thumb-34.jpg" alt="Popular 4" />
+          <p class="card-title">The Island Gambit</p>
+        </article>
+        <article class="media-card">
+          <img src="assets/thumb-55.jpg" alt="Popular 5" />
+          <p class="card-title">Coastal Lines</p>
+        </article>
+        <article class="media-card">
+          <img src="assets/thumb-56.jpg" alt="Popular 6" />
+          <p class="card-title">Second Sunrise</p>
+        </article>
+        <article class="media-card">
+          <img src="assets/thumb-75.jpg" alt="Popular 7" />
+          <p class="card-title">Market Street</p>
+        </article>
+        <article class="media-card">
+          <img src="assets/thumb-76.jpg" alt="Popular 8" />
+          <p class="card-title">River of Time</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Because You Watched... -->
+    <section class="shelf-section" data-shelf>
+      <div class="shelf-header">
+        <h2>Because You Watched Mentalist</h2>
+        <div class="shelf-controls">
+          <button type="button" class="scroll-btn prev-btn" aria-label="Scroll left"><i class="fa-solid fa-chevron-left"></i></button>
+          <button type="button" class="scroll-btn next-btn" aria-label="Scroll right"><i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+      </div>
+      <div class="horizontal-track">
+        <article class="media-card">
+          <img src="assets/thumb-35.jpg" alt="Rec 1" />
+          <p class="card-title">Agent Zero</p>
+        </article>
+        <article class="media-card">
+          <img src="assets/thumb-36.jpg" alt="Rec 2" />
+          <p class="card-title">Winter Ops</p>
+        </article>
+        <article class="media-card">
+          <img src="assets/thumb-37.jpg" alt="Rec 3" />
+          <p class="card-title">Cold Extraction</p>
+        </article>
+        <article class="media-card">
+          <img src="assets/thumb-38.jpg" alt="Rec 4" />
+          <p class="card-title">Cipher</p>
+        </article>
+        <article class="media-card">
+          <img src="assets/thumb-57.jpg" alt="Rec 5" />
+          <p class="card-title">The Silent File</p>
+        </article>
+        <article class="media-card">
+          <img src="assets/thumb-58.jpg" alt="Rec 6" />
+          <p class="card-title">Crosswind</p>
+        </article>
+        <article class="media-card">
+          <img src="assets/thumb-77.jpg" alt="Rec 7" />
+          <p class="card-title">Blackwater Lane</p>
+        </article>
+        <article class="media-card">
+          <img src="assets/thumb-78.jpg" alt="Rec 8" />
+          <p class="card-title">No Safe Harbor</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Critically Acclaimed Bingeworthy TV Dramas -->
+    <section class="shelf-section" data-shelf>
+      <div class="shelf-header">
+        <h2>Critically Acclaimed Bingeworthy TV Dramas</h2>
+        <div class="shelf-controls">
+          <button type="button" class="scroll-btn prev-btn" aria-label="Scroll left"><i class="fa-solid fa-chevron-left"></i></button>
+          <button type="button" class="scroll-btn next-btn" aria-label="Scroll right"><i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+      </div>
+      <div class="horizontal-track">
+        <article class="media-card">
+          <img src="assets/thumb-39.jpg" alt="The Crown" />
+          <p class="card-title">The Crown</p>
+        </article>
+        <article class="media-card">
+          <img src="assets/thumb-40.jpg" alt="Succession" />
+          <p class="card-title">Succession</p>
+        </article>
+        <article class="media-card">
+          <img src="assets/thumb-41.jpg" alt="The Wire" />
+          <p class="card-title">The Wire</p>
+        </article>
+        <article class="media-card">
+          <img src="assets/thumb-42.jpg" alt="Mad Men" />
+          <p class="card-title">Mad Men</p>
+        </article>
+        <article class="media-card">
+          <img src="assets/thumb-59.jpg" alt="The Long Season" />
+          <p class="card-title">The Long Season</p>
+        </article>
+        <article class="media-card">
+          <img src="assets/thumb-60.jpg" alt="Grey District" />
+          <p class="card-title">Grey District</p>
+        </article>
+        <article class="media-card">
+          <img src="assets/thumb-79.jpg" alt="Winter's Verdict" />
+          <p class="card-title">Winter's Verdict</p>
+        </article>
+        <article class="media-card">
+          <img src="assets/thumb-80.jpg" alt="The Glass Season" />
+          <p class="card-title">The Glass Season</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <script src="home.js"></script>
+</body>
+</html>
