@@ -215,7 +215,7 @@ button:focus-visible{
     position: absolute;
     top: 2px;
     left: 64px;
-    font-family: "Poppins-SemiBold", Helvetica;
+    font-family: "Poppins", sans-serif;
     font-weight: 600;
     color: #ffffff;
     font-size: 24px;
