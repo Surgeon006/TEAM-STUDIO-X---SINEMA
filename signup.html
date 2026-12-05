@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> SINEMA — Sign Up </title>
+
+    <!-- Google Fonts: Poppins & Manrope -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="stylesheet" href="signup.css" />
+</head>
+
+<body>
+  <main class="page-wrapper">
+    <div class="auth-frame">
+      <!-- Left Half: Poster Collage -->
+      <section class="poster-panel" aria-label="Movie showcase">
+        <img src="signup.png" alt="Classic and modern movie posters" />
+      </section>
+
+      <!-- Right Half: Sign Up Form -->
+      <section class="form-panel">
+        <div class="form-card">
+          <div class="brand"><span><img src="logo.png" alt="Sinema Logo" /></span></div>
+
+          <div class="heading">
+            <h1>New User?</h1>
+            <p>Enter your details to create an account.</p>
+          </div>
+
+          <form class="signup-form">
+            <div class="name-row">
+              <input type="text" placeholder="First Name" aria-label="First Name" required />
+              <input type="text" placeholder="Last Name" aria-label="Last Name" required />
+            </div>
+
+            <div class="input-with-icon">
+              <i class="fa-regular fa-envelope left-icon"></i>
+              <input type="email" placeholder="Email" aria-label="Email" required />
+            </div>
+
+            <div class="input-with-icon">
+              <i class="fa-solid fa-lock left-icon"></i>
+              <input
+                type="password"
+                id="password"
+                placeholder="Password"
+                aria-label="Password"
+                aria-describedby="passwordCriteria"
+                pattern="(?=.*[A-Z])(?=.*[a-z])(?=.*[0-9])(?=.*[^A-Za-z0-9\s]).*"
+                title="Include an uppercase letter, a lowercase letter, a number, and a special character."
+                required
+              />
+              <button type="button" id="togglePassword" class="right-icon-btn" aria-label="Toggle password visibility" aria-pressed="false">
+                <i class="fa-regular fa-eye-slash"></i>
+              </button>
+            </div>
+
+            <ul class="password-criteria" id="passwordCriteria" aria-label="Password requirements">
+              <li data-password-criterion="uppercase">At least one uppercase letter</li>
+              <li data-password-criterion="lowercase">At least one lowercase letter</li>
+              <li data-password-criterion="number">At least one number</li>
+              <li data-password-criterion="special">At least one special character</li>
+            </ul>
+
+            <button type="submit" class="btn-primary">Sign Up</button>
+          </form>
+
+          <div class="divider">or</div>
+
+          <div class="social-row">
+            <button type="button" aria-label="Continue with Apple">
+              <i class="fa-brands fa-apple"></i>
+            </button>
+            <button type="button" aria-label="Continue with Google">
+              <span class="google-g" aria-hidden="true">G</span>
+            </button>
+            <button type="button" aria-label="Continue with Facebook">
+              <i class="fa-brands fa-facebook-f"></i>
+            </button>
+          </div>
+
+          <p class="footer-text">
+            Already have account? <a href="login.html">Login</a>
+          </p>
+        </div>
+      </section>
+    </div>
+  </main>
+  <script src="signup.js"></script>
+</body>
+</html>
