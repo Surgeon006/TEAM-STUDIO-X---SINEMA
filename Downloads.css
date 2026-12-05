@@ -1,0 +1,1048 @@
+.downloads {
+    background-color: #080808;
+    overflow-y: scroll;
+    width: 100%;
+    min-width: 1440px;
+    min-height: 1328px;
+    position: relative;
+}
+
+.downloads .frame {
+    position: absolute;
+    top: 100px;
+    left: 100px;
+    width: 1240px;
+    height: 114px;
+    display: flex;
+    background-color: #141416;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.downloads .group {
+    margin-top: 12px;
+    height: 90px;
+    margin-left: 12px;
+    margin-right: 926px;
+    flex: 1;
+    gap: 8px;
+    display: flex;
+    flex-direction: column;
+}
+
+.downloads .text-wrapper {
+    margin-right: 211px;
+    flex: 1;
+    max-height: 16px;
+    font-family: "Manrope-Bold", Helvetica;
+    font-weight: 700;
+    color: #ed161f;
+    font-size: 12px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.downloads .hi-favour {
+    width: 205px;
+    height: 36px;
+    font-family: "Poppins-SemiBold", Helvetica;
+    font-weight: 600;
+    color: #ffffff;
+    font-size: 36px;
+    letter-spacing: 0;
+    line-height: 36px;
+    white-space: nowrap;
+}
+
+.downloads .all-your-favourites {
+    width: 296px;
+    height: 22px;
+    font-family: "Manrope-Regular", Helvetica;
+    font-weight: 400;
+    color: #a6a6ac;
+    font-size: 16px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.downloads .PROFILE-NAVIGATION {
+    display: flex;
+    flex-direction: column;
+    width: 240px;
+    align-items: flex-start;
+    gap: 24px;
+    position: absolute;
+    top: 226px;
+    left: 100px;
+}
+
+.downloads .div {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 40px;
+    position: relative;
+    align-self: stretch;
+    width: 100%;
+    flex: 0 0 auto;
+}
+
+.downloads .frame-2 {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    position: relative;
+    align-self: stretch;
+    width: 100%;
+    flex: 0 0 auto;
+}
+
+.downloads .navigation-button {
+    display: flex;
+    width: 240px;
+    height: 44px;
+    align-items: center;
+    justify-content: space-around;
+    gap: 42px;
+    padding: 4px 8px;
+    position: relative;
+    border-radius: 8px;
+}
+
+.downloads .frame-3 {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    position: relative;
+    flex: 1;
+    flex-grow: 1;
+}
+
+.downloads .img {
+    position: relative;
+    width: 16px;
+    height: 16px;
+}
+
+.downloads .dashboard {
+    font-family: var(--body-regular-body-body-3-font-family);
+    font-weight: var(--body-regular-body-body-3-font-weight);
+    font-size: var(--body-regular-body-body-3-font-size);
+    position: relative;
+    width: fit-content;
+    margin-top: -1px;
+    color: #f8fafb;
+    letter-spacing: var(--body-regular-body-body-3-letter-spacing);
+    line-height: var(--body-regular-body-body-3-line-height);
+    font-style: var(--body-regular-body-body-3-font-style);
+}
+
+.downloads .navigation-button-wrapper {
+    align-items: flex-start;
+    align-self: stretch;
+    width: 100%;
+    background-color: #ea2020;
+    display: flex;
+    height: 44px;
+    position: relative;
+    border-radius: 8px;
+}
+
+.downloads .frame-wrapper {
+    align-items: center;
+    justify-content: space-around;
+    gap: 42px;
+    padding: 4px 8px;
+    flex: 1;
+    flex-grow: 1;
+    display: flex;
+    height: 44px;
+    position: relative;
+    border-radius: 8px;
+}
+
+.downloads .arrow-down {
+    position: relative;
+    align-self: stretch;
+    width: 16px;
+}
+
+.downloads .vuesax-outline-arrow {
+    width: 16px;
+    height: 19px;
+    display: flex;
+}
+
+.downloads .arrow-down-2 {
+    flex: 1;
+    width: 16px;
+    position: relative;
+}
+
+.downloads .vector {
+    position: absolute;
+    width: 78.41%;
+    height: 42.99%;
+    top: 57.01%;
+    left: 21.59%;
+}
+
+.downloads .vector-2 {
+    position: absolute;
+    width: 53.12%;
+    height: 88.54%;
+    top: 11.46%;
+    left: 46.88%;
+}
+
+.downloads .vector-3 {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+}
+
+.downloads .dashboard-2 {
+    font-family: "Inter-SemiBold", Helvetica;
+    font-weight: 600;
+    font-size: 16px;
+    white-space: nowrap;
+    position: relative;
+    width: fit-content;
+    margin-top: -1px;
+    color: #f8fafb;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.downloads .account-divider {
+    position: relative;
+    align-self: stretch;
+    width: 100%;
+    height: 2px;
+    background-color: #29292d;
+}
+
+.downloads .frame-4 {
+    display: flex;
+    flex-direction: column;
+    width: 115px;
+    align-items: flex-start;
+    gap: 8px;
+    position: relative;
+    flex: 0 0 auto;
+}
+
+.downloads .text-wrapper-2 {
+    position: relative;
+    align-self: stretch;
+    margin-top: -1px;
+    font-family: "Inter-Regular", Helvetica;
+    font-weight: 400;
+    color: #a6a6ac;
+    font-size: 14px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.downloads .text-wrapper-3 {
+    position: relative;
+    align-self: stretch;
+    font-family: "Manrope-Bold", Helvetica;
+    font-weight: 700;
+    color: #ffffff;
+    font-size: 14px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.downloads .frame-5 {
+    position: absolute;
+    top: 226px;
+    left: 380px;
+    width: 186px;
+    height: 30px;
+    display: flex;
+    gap: 16px;
+}
+
+.downloads .downloading-heading {
+    width: 135px;
+    height: 30px;
+    font-family: "Poppins-SemiBold", Helvetica;
+    font-weight: 600;
+    color: #ffffff;
+    font-size: 20px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.downloads .text-wrapper-4 {
+    margin-top: 5.5px;
+    width: 35px;
+    height: 19px;
+    font-size: 14px;
+    font-family: "Manrope-Regular", Helvetica;
+    font-weight: 400;
+    color: #a6a6ac;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.downloads .available-on-this {
+    position: absolute;
+    top: 232px;
+    left: 1190px;
+    font-family: "Manrope-Regular", Helvetica;
+    font-weight: 400;
+    color: #a6a6ac;
+    font-size: 14px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.downloads .dune-part-two {
+    position: absolute;
+    width: calc(100% - 480px);
+    top: 270px;
+    left: 380px;
+    height: 120px;
+    background-color: #141416;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid;
+    border-color: #29292d;
+}
+
+.downloads .text-wrapper-5 {
+    position: absolute;
+    width: calc(100% - 807px);
+    top: 16px;
+    left: 24px;
+    font-family: "Poppins-Bold", Helvetica;
+    font-weight: 700;
+    color: #ffffff;
+    font-size: 20px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.downloads .movie-HD {
+    position: absolute;
+    width: calc(100% - 807px);
+    top: 50px;
+    left: 24px;
+    font-family: "Inter-Regular", Helvetica;
+    font-weight: 400;
+    color: #a6a6ac;
+    font-size: 14px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.downloads .pause-download {
+    position: absolute;
+    top: 30px;
+    left: 843px;
+    width: 24px;
+    height: 24px;
+}
+
+.downloads .cancel-download {
+    position: absolute;
+    top: 30px;
+    left: 909px;
+    width: 24px;
+    height: 24px;
+    aspect-ratio: 1;
+}
+
+.downloads .element-MB-of-GB {
+    position: absolute;
+    top: 88px;
+    left: 24px;
+    font-family: "Manrope-Regular", Helvetica;
+    font-weight: 400;
+    color: #a6a6ac;
+    font-size: 12px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.downloads .download-progress {
+    position: absolute;
+    top: 94px;
+    left: 246px;
+    width: 490px;
+    height: 4px;
+    display: flex;
+    background-color: #353539;
+    border-radius: 2px;
+    overflow: hidden;
+}
+
+.downloads .storage-used {
+    width: 235px;
+    height: 4px;
+    background-color: #ed161f;
+    border-radius: 2px;
+}
+
+.downloads .text-wrapper-6 {
+    position: absolute;
+    top: 88px;
+    left: 832px;
+    font-size: 12px;
+    font-family: "Manrope-Regular", Helvetica;
+    font-weight: 400;
+    color: #a6a6ac;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.downloads .frame-6 {
+    position: absolute;
+    top: 410px;
+    left: 380px;
+    width: 203px;
+    height: 36px;
+    display: flex;
+    gap: 16px;
+}
+
+.downloads .text-wrapper-7 {
+    width: 155px;
+    height: 36px;
+    font-family: "Poppins-SemiBold", Helvetica;
+    font-weight: 600;
+    color: #ffffff;
+    font-size: 24px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.downloads .text-wrapper-8 {
+    margin-top: 9px;
+    width: 32px;
+    height: 18px;
+    font-size: 13px;
+    font-family: "Manrope-Regular", Helvetica;
+    font-weight: 400;
+    color: #a6a6ac;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.downloads .text-wrapper-9 {
+    position: absolute;
+    top: 418px;
+    left: 1191px;
+    font-family: "Manrope-Regular", Helvetica;
+    font-weight: 400;
+    color: #a6a6ac;
+    font-size: 14px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.downloads .downloaded-titles {
+    position: absolute;
+    top: 458px;
+    left: 380px;
+    width: 960px;
+    height: 208px;
+    background-color: #141416;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid;
+    border-color: #29292d;
+}
+
+.downloads .download {
+    position: absolute;
+    top: 94px;
+    left: 224px;
+    width: 18px;
+    height: 18px;
+}
+
+.downloads .black-widow-artwork {
+    position: absolute;
+    top: 20px;
+    left: 24px;
+    width: 180px;
+    height: 108px;
+    border-radius: 4px;
+    background-image: url(./img/black-widow-artwork.png);
+    background-size: cover;
+    background-position: 50% 50%;
+}
+
+.downloads .text-wrapper-10 {
+    position: absolute;
+    width: calc(100% - 812px);
+    top: 32px;
+    left: 228px;
+    font-family: "Poppins-Bold", Helvetica;
+    font-weight: 700;
+    color: #ffffff;
+    font-size: 20px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.downloads .movie-h-m-HD {
+    position: absolute;
+    width: calc(100% - 812px);
+    top: 70px;
+    left: 228px;
+    font-family: "Inter-Regular", Helvetica;
+    font-weight: 400;
+    color: #a6a6ac;
+    font-size: 14px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.downloads .play-circle {
+    position: absolute;
+    top: 63px;
+    left: 838px;
+    width: 24px;
+    height: 24px;
+    aspect-ratio: 1;
+}
+
+.downloads .akar-icons-trash-can {
+    position: absolute;
+    top: 63px;
+    left: 904px;
+    width: 24px;
+    height: 24px;
+    aspect-ratio: 1;
+}
+
+.downloads .text-wrapper-11 {
+    position: absolute;
+    width: calc(100% - 260px);
+    top: 99px;
+    left: 228px;
+    font-family: "Inter-Regular", Helvetica;
+    font-weight: 400;
+    color: #8ae0b0;
+    font-size: 14px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.downloads .storage-divider {
+    position: absolute;
+    top: 148px;
+    left: 20px;
+    width: 912px;
+    height: 1px;
+    background-color: #29292d;
+}
+
+.downloads .text-wrapper-12 {
+    position: absolute;
+    top: 169px;
+    left: 20px;
+    font-family: "Manrope-Regular", Helvetica;
+    font-weight: 400;
+    color: #a6a6ac;
+    font-size: 13px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.downloads .storage-capacity {
+    position: absolute;
+    top: 178px;
+    left: 177px;
+    width: 540px;
+    height: 4px;
+    display: flex;
+    background-color: #353539;
+    border-radius: 2px;
+    overflow: hidden;
+}
+
+.downloads .storage-used-2 {
+    margin-top: 1px;
+    width: 64px;
+    height: 4px;
+    background-color: #ed161f;
+    border-radius: 2px;
+}
+
+.downloads .text-wrapper-13 {
+    position: absolute;
+    top: 169px;
+    left: 816px;
+    font-family: "Manrope-Regular", Helvetica;
+    font-weight: 400;
+    color: #a6a6ac;
+    font-size: 13px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.downloads .downloaded-titles-wrapper {
+    display: flex;
+    flex-direction: column;
+    width: calc(100% - 480px);
+    align-items: center;
+    gap: 20px;
+    position: absolute;
+    top: 682px;
+    left: 380px;
+}
+
+.downloads .downloaded-titles-2 {
+    position: relative;
+    width: 960px;
+    height: 208px;
+    background-color: #141416;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid;
+    border-color: #29292d;
+}
+
+.downloads .lost-in-the-jungle {
+    position: absolute;
+    top: 20px;
+    left: 24px;
+    width: 180px;
+    height: 108px;
+    border-radius: 6px;
+    background-image: url(./img/lost-in-the-jungle-artwork.png);
+    background-size: cover;
+    background-position: 50% 50%;
+}
+
+.downloads .black-widow {
+    position: absolute;
+    top: 32px;
+    left: 228px;
+    width: 182px;
+    font-family: "Poppins-Bold", Helvetica;
+    font-weight: 700;
+    color: #ffffff;
+    font-size: 20px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.downloads .movie-HD-2 {
+    position: absolute;
+    width: calc(100% - 778px);
+    top: 70px;
+    left: 228px;
+    font-family: "Manrope-Regular", Helvetica;
+    font-weight: 400;
+    color: #a6a6ac;
+    font-size: 16px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.downloads .download-preferences {
+    position: absolute;
+    width: calc(100% - 480px);
+    top: 910px;
+    left: 380px;
+    height: 164px;
+    background-color: #141416;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid;
+    border-color: #29292d;
+}
+
+.downloads .text-wrapper-14 {
+    position: absolute;
+    width: calc(100% - 711px);
+    top: 20px;
+    left: 24px;
+    font-family: "Poppins-SemiBold", Helvetica;
+    font-weight: 600;
+    color: #ffffff;
+    font-size: 20px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.downloads .p {
+    position: absolute;
+    width: calc(100% - 711px);
+    top: 54px;
+    left: 24px;
+    font-family: "Manrope-Regular", Helvetica;
+    font-weight: 400;
+    color: #a6a6ac;
+    font-size: 14px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.downloads .action {
+    display: inline-flex;
+    align-items: flex-start;
+    position: absolute;
+    top: 24px;
+    left: 835px;
+}
+
+.downloads .div-wrapper {
+    display: inline-flex;
+    height: 44px;
+    align-items: center;
+    justify-content: center;
+    padding: 8px 16px;
+    position: relative;
+    flex: 0 0 auto;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 0.3px solid;
+    border-color: #c3c5c6;
+}
+
+.downloads .learn-wrapper {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 0px 4px;
+    position: relative;
+    flex: 0 0 auto;
+}
+
+.downloads .learn {
+    position: relative;
+    width: fit-content;
+    margin-top: -1px;
+    font-family: "Inter-Regular", Helvetica;
+    font-weight: 400;
+    color: #ffffff;
+    font-size: 16px;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+
+.downloads .text-wrapper-15 {
+    position: absolute;
+    width: calc(100% - 842px);
+    top: 93px;
+    left: 24px;
+    font-family: "Manrope-Bold", Helvetica;
+    font-weight: 700;
+    color: #ffffff;
+    font-size: 14px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.downloads .text-wrapper-16 {
+    position: absolute;
+    width: calc(100% - 842px);
+    top: 120px;
+    left: 24px;
+    font-family: "Manrope-Regular", Helvetica;
+    font-weight: 400;
+    color: #a6a6ac;
+    font-size: 14px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.downloads .preference-divider {
+    position: absolute;
+    top: 93px;
+    left: 306px;
+    width: 1px;
+    height: 48px;
+    background-color: #29292d;
+    border-radius: 8px;
+}
+
+.downloads .text-wrapper-17 {
+    position: absolute;
+    width: calc(100% - 823px);
+    top: 93px;
+    left: 323px;
+    font-family: "Manrope-Bold", Helvetica;
+    font-weight: 700;
+    color: #ffffff;
+    font-size: 14px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.downloads .text-wrapper-18 {
+    position: absolute;
+    width: calc(100% - 823px);
+    top: 120px;
+    left: 323px;
+    font-family: "Manrope-Regular", Helvetica;
+    font-weight: 400;
+    color: #a6a6ac;
+    font-size: 14px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.downloads .preference-divider-2 {
+    position: absolute;
+    top: 93px;
+    left: 624px;
+    width: 1px;
+    height: 48px;
+    background-color: #29292d;
+    border-radius: 8px;
+}
+
+.downloads .text-wrapper-19 {
+    position: absolute;
+    width: calc(100% - 828px);
+    top: 93px;
+    left: 641px;
+    font-family: "Manrope-Bold", Helvetica;
+    font-weight: 700;
+    color: #ffffff;
+    font-size: 14px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.downloads .text-wrapper-20 {
+    position: absolute;
+    width: calc(100% - 828px);
+    top: 120px;
+    left: 641px;
+    font-family: "Manrope-Regular", Helvetica;
+    font-weight: 400;
+    color: #a6a6ac;
+    font-size: 14px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.downloads .group-2 {
+    position: absolute;
+    top: 1106px;
+    left: 380px;
+    width: 344px;
+    height: 47px;
+    gap: 6px;
+    display: flex;
+    flex-direction: column;
+}
+
+.downloads .text-wrapper-21 {
+    width: 340px;
+    height: 22px;
+    font-family: "Manrope-Bold", Helvetica;
+    font-weight: 700;
+    color: #ffffff;
+    font-size: 16px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.downloads .text-wrapper-22 {
+    width: 340px;
+    height: 19px;
+    font-family: "Manrope-Regular", Helvetica;
+    font-weight: 400;
+    color: #a6a6ac;
+    font-size: 14px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.downloads .action-wrapper {
+    display: inline-flex;
+    align-items: flex-start;
+    position: absolute;
+    top: 1108px;
+    left: 1185px;
+}
+
+.downloads .frame-7 {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 1440px;
+    height: 80px;
+    display: flex;
+    background-color: #080808;
+}
+
+.downloads .frame-8 {
+    display: inline-flex;
+    margin-top: 20px;
+    width: 1240px;
+    height: 40px;
+    margin-left: 100px;
+    position: relative;
+    align-items: center;
+    gap: 260px;
+}
+
+.downloads .SINEMA-LOGO {
+    position: relative;
+    width: 178px;
+    height: 32px;
+    background-image: url(./img/vector-3.svg);
+    background-size: 100% 100%;
+}
+
+.downloads .component {
+    position: relative;
+    width: 358px;
+    height: 36px;
+}
+
+.downloads .badges {
+    display: inline-flex;
+    height: 100%;
+    align-items: flex-start;
+    position: absolute;
+    width: 17.88%;
+    top: 0;
+    left: 0;
+}
+
+.downloads .badge-wrapper {
+    display: flex;
+    width: 64px;
+    height: 36px;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    padding: 4px 8px;
+    position: relative;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 0.3px solid;
+    border-color: #c3c5c6;
+    box-shadow: var(--drop-shadow);
+}
+
+.downloads .badge {
+    font-family: "Manrope-Regular", Helvetica;
+    font-weight: 400;
+    font-size: 14px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: fit-content;
+    color: #ffffff;
+    text-align: center;
+    letter-spacing: 0;
+    line-height: 16px;
+    white-space: nowrap;
+}
+
+.downloads .badges-wrapper {
+    display: flex;
+    width: 17.88%;
+    height: 100%;
+    align-items: flex-start;
+    position: absolute;
+    top: 0;
+    left: 27.37%;
+}
+
+.downloads .badges-2 {
+    display: flex;
+    width: 17.88%;
+    height: 100%;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    top: 0;
+    left: 54.75%;
+}
+
+.downloads .badges-3 {
+    display: flex;
+    width: 17.88%;
+    height: 100%;
+    align-items: flex-start;
+    position: absolute;
+    top: 0;
+    left: 82.12%;
+}
+
+.downloads .badges-4 {
+    display: flex;
+    height: 36px;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    padding: 4px 8px;
+    position: relative;
+    flex: 1;
+    flex-grow: 1;
+    background-color: #e60721;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 0.3px solid;
+    border-color: #c3c5c6;
+    box-shadow: var(--drop-shadow);
+}
+
+.downloads .badge-2 {
+    font-family: "Manrope-SemiBold", Helvetica;
+    font-weight: 600;
+    font-size: 16px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: fit-content;
+    color: #ffffff;
+    text-align: center;
+    letter-spacing: 0;
+    line-height: 16px;
+    white-space: nowrap;
+}
+
+.downloads .frame-9 {
+    position: relative;
+    width: 184px;
+    height: 40px;
+}
+
+.downloads .akar-icons-search {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 40px;
+    height: 40px;
+    aspect-ratio: 1;
+}
+
+.downloads .text-wrapper-23 {
+    position: absolute;
+    top: 2px;
+    left: 64px;
+    font-family: "Poppins-SemiBold", Helvetica;
+    font-weight: 600;
+    color: #ffffff;
+    font-size: 24px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.downloads::-webkit-scrollbar {
+    width: 0;
+    display: none;
+}

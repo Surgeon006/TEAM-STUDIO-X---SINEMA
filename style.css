@@ -1,0 +1,303 @@
+.sign-up {
+  	width: 100%;
+  	height: 810px;
+  	position: relative;
+  	overflow: hidden;
+  	background-size: cover;
+  	background-repeat: no-repeat;
+  	background-position: top;
+  	text-align: left;
+  	font-size: 24px;
+  	color: #fff;
+  	font-family: Poppins;
+}
+.sign-up-child {
+  	position: absolute;
+  	top: 0px;
+  	left: 0px;
+  	border-radius: 0px 100px 100px 0px;
+  	width: 720px;
+  	height: 810px;
+  	object-fit: cover;
+  	opacity: 0.6;
+}
+.instance-parent {
+  	position: absolute;
+  	top: 101px;
+  	left: 844px;
+  	width: 480px;
+  	height: 608px;
+  	display: flex;
+  	flex-direction: column;
+  	align-items: center;
+  	gap: 72px;
+}
+.vector-parent {
+  	width: 178px;
+  	height: 36px;
+  	position: relative;
+}
+.instance-child {
+  	position: absolute;
+  	height: 100%;
+  	width: 18.37%;
+  	top: 0%;
+  	right: 81.63%;
+  	bottom: 0%;
+  	left: 0%;
+  	max-width: 100%;
+  	overflow: hidden;
+  	max-height: 100%;
+}
+.union-icon {
+  	position: absolute;
+  	height: 64.17%;
+  	width: 79.1%;
+  	top: 18%;
+  	right: 0%;
+  	bottom: 17.84%;
+  	left: 20.9%;
+  	max-width: 100%;
+  	overflow: hidden;
+  	max-height: 100%;
+}
+.frame-parent {
+  	align-self: stretch;
+  	display: flex;
+  	flex-direction: column;
+  	align-items: flex-start;
+  	gap: 32px;
+}
+.new-user-parent {
+  	width: 314px;
+  	display: flex;
+  	flex-direction: column;
+  	align-items: flex-start;
+  	gap: 10px;
+}
+.new-user {
+  	align-self: stretch;
+  	height: 27px;
+  	position: relative;
+  	display: inline-block;
+  	flex-shrink: 0;
+}
+.enter-your-details {
+  	align-self: stretch;
+  	position: relative;
+  	font-size: 14px;
+  	font-family: Manrope;
+}
+.frame-group {
+  	align-self: stretch;
+  	display: flex;
+  	flex-direction: column;
+  	align-items: center;
+  	gap: 12px;
+  	font-size: 12px;
+  	color: #c3c5c6;
+  	font-family: Manrope;
+}
+.frame-div {
+  	align-self: stretch;
+  	display: flex;
+  	flex-direction: column;
+  	align-items: flex-start;
+  	gap: 16px;
+}
+.input-field-parent {
+  	align-self: stretch;
+  	display: flex;
+  	align-items: center;
+  	gap: 14px;
+}
+.input-field {
+  	height: 44px;
+  	width: 232px;
+  	border-radius: 8px;
+  	background-color: #fff;
+  	display: flex;
+  	flex-direction: column;
+  	align-items: flex-start;
+  	gap: 8px;
+}
+.input-field-inner {
+  	align-self: stretch;
+  	display: flex;
+  	flex-direction: column;
+  	align-items: flex-start;
+  	flex-shrink: 0;
+}
+.this-is-a-placeholder-wrapper {
+  	align-self: stretch;
+  	height: 44px;
+  	border-radius: 8px;
+  	border: 1px solid #a8abab;
+  	box-sizing: border-box;
+  	display: flex;
+  	align-items: center;
+  	padding: 8px 16px;
+}
+.this-is-a {
+  	flex: 1;
+  	position: relative;
+}
+.input-field-child {
+  	width: 87px;
+  	height: 7px;
+  	display: flex;
+  	align-items: center;
+  	justify-content: center;
+  	flex-shrink: 0;
+}
+.input-field3 {
+  	align-self: stretch;
+  	height: 44px;
+  	border-radius: 8px;
+  	background-color: #fff;
+  	display: flex;
+  	flex-direction: column;
+  	align-items: flex-start;
+  	gap: 8px;
+}
+.sms-parent {
+  	align-self: stretch;
+  	height: 44px;
+  	border-radius: 8px;
+  	border: 1px solid #a8abab;
+  	box-sizing: border-box;
+  	display: flex;
+  	align-items: center;
+  	padding: 8px 16px;
+  	gap: 12px;
+}
+.sms {
+  	height: 18px;
+  	width: 18px;
+  	position: relative;
+}
+.vuesaxlinearsms-icon {
+  	position: absolute;
+  	height: 100%;
+  	width: 100%;
+  	top: 0%;
+  	right: 0%;
+  	bottom: 0%;
+  	left: 0%;
+  	max-width: 100%;
+  	overflow: hidden;
+  	max-height: 100%;
+}
+.action {
+  	align-self: stretch;
+  	display: flex;
+  	align-items: flex-start;
+  	font-size: 16px;
+  	color: #fff;
+  	font-family: Inter;
+}
+.action2 {
+  	height: 44px;
+  	flex: 1;
+  	border-radius: 8px;
+  	background-color: #ea2121;
+  	overflow: hidden;
+  	display: flex;
+  	align-items: center;
+  	justify-content: center;
+  	padding: 8px 16px;
+  	box-sizing: border-box;
+}
+.learn-wrapper {
+  	display: flex;
+  	align-items: center;
+  	justify-content: center;
+  	padding: 0px 4px;
+}
+.learn {
+  	position: relative;
+}
+.frame-parent2 {
+  	width: 457px;
+  	display: flex;
+  	flex-direction: column;
+  	align-items: center;
+  	justify-content: center;
+  	gap: 12px;
+  	font-size: 16px;
+  	color: #5a5c5e;
+}
+.group-wrapper {
+  	align-self: stretch;
+  	display: flex;
+  	flex-direction: column;
+  	align-items: flex-start;
+  	justify-content: center;
+}
+.line-parent {
+  	width: 457px;
+  	height: 22px;
+  	position: relative;
+}
+.group-child {
+  	position: absolute;
+  	top: 14.51px;
+  	left: -0.25px;
+  	background-color: #5a5c5e;
+  	border-top: 0.5px solid #5a5c5e;
+  	box-sizing: border-box;
+  	width: 223.5px;
+  	height: 0.5px;
+}
+.group-item {
+  	position: absolute;
+  	top: 14.75px;
+  	left: 254.76px;
+  	background-color: #5a5c5e;
+  	border-top: 0.5px solid #5a5c5e;
+  	box-sizing: border-box;
+  	width: 202.5px;
+  	height: 0.5px;
+  	transform:  rotate(-0.3deg);
+  	transform-origin: 0 0;
+}
+.or {
+  	position: absolute;
+  	top: 0px;
+  	left: 231.01px;
+  	text-shadow: 1px 0 0 #5a5c5e, 0 1px 0 #5a5c5e, -1px 0 0 #5a5c5e, 0 -1px 0 #5a5c5e;
+}
+.action-parent {
+  	display: flex;
+  	align-items: center;
+  	gap: 36px;
+}
+.action3 {
+  	height: 44px;
+  	border-radius: 8px;
+  	border: 0.3px solid #c3c5c6;
+  	box-sizing: border-box;
+  	overflow: hidden;
+  	display: flex;
+  	align-items: center;
+  	justify-content: center;
+  	padding: 8px 16px;
+}
+.deviconapple {
+  	height: 20px;
+  	width: 20px;
+  	position: relative;
+}
+.already-have-account-parent {
+  	display: flex;
+  	align-items: center;
+  	gap: 4px;
+  	color: #fff;
+  	font-family: Poppins;
+}
+.login {
+  	position: relative;
+  	font-weight: 600;
+  	color: #f04545;
+}
+
