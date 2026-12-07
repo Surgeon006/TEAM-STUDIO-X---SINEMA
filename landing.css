@@ -1,0 +1,573 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #08080a;
+  color: #ffffff;
+  font-family: "Manrope", sans-serif;
+  overflow-x: hidden;
+}
+
+/* Hero Section */
+.hero-backdrop {
+  position: relative;
+  overflow: hidden;
+  background-color: #08080a;
+  background-image:
+    linear-gradient(rgba(8, 8, 10, 0.12), rgba(8, 8, 10, 0.12)),
+    url("hero.png");
+  background-position: center, center;
+  background-repeat: no-repeat, no-repeat;
+  background-size: cover, cover;
+}
+
+.hero-section {
+  position: relative;
+  z-index: 2;
+  min-height: 540px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 1.5rem 3rem 4.5rem;
+  background: transparent;
+}
+
+.hero-scrim {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at center, rgba(8, 8, 10, 0.35) 0%, rgba(8, 8, 10, 0.72) 75%, rgba(8, 8, 10, 0.68) 100%);
+  z-index: 1;
+}
+
+.landing-header {
+  position: relative;
+  z-index: 2;
+  max-width: 1240px;
+  width: 100%;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+.brand img {
+  display: block;
+  width: 150px;
+  height: auto;
+}
+
+.header-signup-btn {
+  text-decoration: none;
+  background: #dc2626;
+  color: #ffffff;
+  font-family: "Poppins", sans-serif;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  padding: 0.45rem 0.9rem;
+  border-radius: 4px;
+  transition: background 0.2s ease;
+}
+
+.header-signup-btn:hover {
+  background: #b91c1c;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 640px;
+  margin: 2.5rem auto 0;
+  text-align: center;
+}
+
+.hero-content h1 {
+  font-family: "Poppins", sans-serif;
+  font-size: 2.65rem;
+  font-weight: 800;
+  line-height: 1.15;
+  margin-bottom: 0.85rem;
+}
+
+.hero-price {
+  font-size: 0.98rem;
+  font-weight: 600;
+  color: #f4f4f5;
+  margin-bottom: 1.15rem;
+}
+
+.hero-cta-copy {
+  font-size: 0.88rem;
+  color: #e4e4e7;
+  margin-bottom: 1rem;
+}
+
+.hero-email-form {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  max-width: 490px;
+  margin: 0 auto;
+}
+
+.hero-email-form input[type="email"] {
+  flex: 1;
+  padding: 0.82rem 1rem;
+  border-radius: 4px;
+  border: 1px solid #71717a;
+  background: rgba(24, 24, 27, 0.85);
+  color: #ffffff;
+  font-family: "Manrope", sans-serif;
+  font-size: 0.9rem;
+  outline: none;
+}
+
+.hero-email-form input[type="email"]::placeholder {
+  color: #d4d4d8;
+}
+
+.hero-email-form input[type="email"]:focus {
+  border-color: #ffffff;
+}
+
+.btn-get-started {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.82rem 1.25rem;
+  border: none;
+  border-radius: 4px;
+  background: #dc2626;
+  color: #ffffff;
+  font-family: "Poppins", sans-serif;
+  font-size: 0.85rem;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.2s ease;
+}
+
+.btn-get-started:hover {
+  background: #b91c1c;
+}
+
+/* Curved Red Arc */
+.arc-divider {
+  position: relative;
+  z-index: 2;
+  width: 140%;
+  margin-left: -20%;
+  height: 230px;
+  overflow: hidden;
+  background: radial-gradient(ellipse at top, rgba(220, 38, 38, 0.22) 0%, transparent 70%);
+}
+
+.arc-divider::before {
+  position: absolute;
+  z-index: 2;
+  top: 30px;
+  left: 10%;
+  width: 80%;
+  height: 700px;
+  border: 3px solid #dc2626;
+  border-radius: 50%;
+  content: "";
+}
+
+.arc-divider::after {
+  position: absolute;
+  z-index: 1;
+  top: 30px;
+  left: 10%;
+  width: 80%;
+  height: 700px;
+  border-radius: 50%;
+  background: #08080a;
+  content: "";
+}
+
+/* Main Content */
+.landing-main {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0.5rem 2.5rem 3.5rem;
+}
+
+/* Partner Strip */
+.partner-strip {
+  padding: 0.5rem 0 2rem;
+}
+
+.partner-logos {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+
+.logo-marvel {
+  display: inline-flex;
+  align-items: center;
+}
+
+.logo-marvel img {
+  width: 120px;
+}
+
+.logo-disney {
+  display: inline-flex;
+  align-items: center;
+}
+
+.logo-disney img {
+  width: 110px;
+}
+
+.logo-wb {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.logo-wb img {
+  width: 58px;
+}
+
+.logo-universal {
+  display: inline-flex;
+  align-items: center;
+}
+
+.logo-universal img {
+  width: 115px;
+}
+
+.logo-paramount {
+  color: #2563eb;
+  font-size: 1.65rem;
+}
+
+.logo-netflix {
+  display: inline-flex;
+  align-items: center;
+}
+
+.logo-netflix img {
+  width: 85px;
+}
+
+.logo-dreamworks {
+  display: inline-flex;
+  align-items: center;
+}
+
+.logo-dreamworks img {
+  width: 125px;
+}
+
+.logo-sinema {
+  display: inline-flex;
+  align-items: center;
+}
+
+.logo-sinema img {
+  display: block;
+  width: 90px;
+  height: auto;
+}
+
+.partner-logos img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+/* Trending Now */
+.trending-section {
+  margin-top: 1rem;
+}
+
+.section-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+}
+
+.section-head h2,
+.reasons-section h2 {
+  font-family: "Poppins", sans-serif;
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.trending-track {
+  display: flex;
+  flex-direction: row;
+  gap: 1.25rem;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  padding-bottom: 0.5rem;
+  scrollbar-width: thin;
+  scrollbar-color: #27272a transparent;
+}
+
+.trending-card {
+  position: relative;
+  flex: 0 0 215px;
+  height: 155px;
+  border-radius: 6px;
+  overflow: hidden;
+  background: #121215;
+  border: 1px solid #27272a;
+}
+
+.trending-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.rank-number {
+  position: absolute;
+  bottom: 0.15rem;
+  left: 0.45rem;
+  font-family: "Poppins", sans-serif;
+  font-size: 3rem;
+  font-weight: 800;
+  line-height: 1;
+  color: #dc2626;
+  pointer-events: none;
+}
+
+/* More Reasons to Join (2x2 Grid) */
+.reasons-section {
+  margin-top: 2.75rem;
+}
+
+.reasons-section h2 {
+  margin-bottom: 1.15rem;
+}
+
+.reasons-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+
+.reason-card {
+  background: linear-gradient(145deg, #1b1116 0%, #111115 100%);
+  border: 1px solid #27272a;
+  border-radius: 10px;
+  padding: 1.35rem 1.5rem;
+  min-height: 122px;
+}
+
+.reason-card h3 {
+  font-family: "Poppins", sans-serif;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 0.4rem;
+}
+
+.reason-card p {
+  font-size: 0.85rem;
+  color: #d4d4d8;
+  line-height: 1.45;
+  max-width: 440px;
+}
+
+/* Footer */
+.sinema-footer {
+  background: #08080a;
+  color: #ffffff;
+  padding: 3.5rem 2.5rem 2rem;
+  border-top: 1px solid #18181b;
+}
+
+.footer-container {
+  max-width: 1240px;
+  margin: 0 auto;
+}
+
+.footer-top {
+  display: grid;
+  grid-template-columns: 1.15fr 2.35fr;
+  gap: 3rem;
+  align-items: start;
+}
+
+.footer-brand {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+  margin-bottom: 0.85rem;
+}
+
+.footer-brand img {
+  display: block;
+  width: 165px;
+  max-width: 100%;
+  height: auto;
+}
+
+.footer-tagline {
+  color: #d4d4d8;
+  font-size: 0.82rem;
+  line-height: 1.55;
+  max-width: 250px;
+}
+
+.footer-columns {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(110px, 1fr));
+  gap: 2rem;
+}
+
+.footer-col h3 {
+  font-family: "Poppins", sans-serif;
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 0.95rem;
+}
+
+.footer-col ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.footer-col a {
+  text-decoration: none;
+  color: #e4e4e7;
+  font-size: 0.8rem;
+}
+
+.footer-col a:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.footer-newsletter {
+  margin-top: 2.5rem;
+  max-width: 520px;
+}
+
+.footer-newsletter h3 {
+  font-family: "Poppins", sans-serif;
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin-bottom: 0.3rem;
+}
+
+.footer-newsletter p {
+  color: #a1a1aa;
+  font-size: 0.78rem;
+  margin-bottom: 0.95rem;
+}
+
+.newsletter-form {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+}
+
+.newsletter-form input[type="email"] {
+  flex: 1;
+  max-width: 340px;
+  padding: 0.68rem 0.95rem;
+  border-radius: 6px;
+  border: 1px solid #d4d4d8;
+  background: #e4e4e7;
+  color: #18181b;
+  font-family: "Manrope", sans-serif;
+  font-size: 0.84rem;
+  outline: none;
+}
+
+.subscribe-btn {
+  padding: 0.68rem 1.35rem;
+  border-radius: 6px;
+  border: none;
+  background: #ffffff;
+  color: #08080a;
+  font-family: "Manrope", sans-serif;
+  font-size: 0.84rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.newsletter-feedback {
+  margin-top: 0.6rem !important;
+  color: #86efac !important;
+  font-size: 0.78rem !important;
+}
+
+.footer-bottom {
+  margin-top: 2.25rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid #d4d4d8;
+}
+
+.footer-bottom p {
+  color: #d4d4d8;
+  font-size: 0.76rem;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .reasons-grid,
+  .footer-top {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-columns {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .hero-section {
+    padding: 1.25rem 1.25rem 4rem;
+  }
+
+  .hero-content h1 {
+    font-size: 1.9rem;
+  }
+
+  .hero-email-form,
+  .newsletter-form {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .newsletter-form input[type="email"] {
+    max-width: none;
+  }
+
+  .landing-main,
+  .sinema-footer {
+    padding-left: 1.25rem;
+    padding-right: 1.25rem;
+  }
+
+  .trending-card {
+    flex: 0 0 165px;
+    height: 120px;
+  }
+}
