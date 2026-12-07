@@ -41,7 +41,7 @@
 
             <div class="input-with-icon">
               <i class="fa-regular fa-envelope left-icon"></i>
-              <input type="email" placeholder="Email" aria-label="Email" required />
+              <input type="email" id="signupEmail" placeholder="Email" aria-label="Email" autocomplete="email" required />
             </div>
 
             <div class="input-with-icon">
@@ -70,6 +70,7 @@
 
             <button type="submit" class="btn-primary">Sign Up</button>
           </form>
+          <p class="auth-feedback" id="signupFeedback" role="status" aria-live="polite" hidden></p>
 
           <div class="divider">or</div>
 
@@ -92,6 +93,7 @@
       </section>
     </div>
   </main>
+  <script src="auth-storage.js"></script>
   <script src="signup.js"></script>
 </body>
 </html>

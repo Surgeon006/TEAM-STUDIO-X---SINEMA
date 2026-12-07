@@ -29,8 +29,24 @@ passwordInput.addEventListener("input", updatePasswordCriteria);
 updatePasswordCriteria();
 
 const signupForm = document.querySelector(".signup-form");
+const signupEmail = document.getElementById("signupEmail");
+const signupFeedback = document.getElementById("signupFeedback");
+const signupButton = signupForm.querySelector('button[type="submit"]');
 
-signupForm.addEventListener("submit", (event) => {
+signupForm.addEventListener("submit", async (event) => {
   event.preventDefault();
-  window.location.href = "login.html";
+  signupFeedback.hidden = true;
+  signupFeedback.textContent = "";
+  signupButton.disabled = true;
+
+  try {
+    await window.SinemaAuth.registerAccount(signupEmail.value, passwordInput.value);
+    window.location.href = "login.html";
+  } catch (error) {
+    signupFeedback.textContent =
+      error instanceof Error ? error.message : "Unable to create your account. Please try again.";
+    signupFeedback.hidden = false;
+  } finally {
+    signupButton.disabled = false;
+  }
 });
