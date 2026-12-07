@@ -77,6 +77,10 @@ body {
   font-weight: 600;
 }
 
+.nav-toggle {
+  display: none;
+}
+
 .topbar-right {
   display: flex;
   align-items: center;
@@ -513,14 +517,49 @@ body {
   }
 
   .nav-links {
-    grid-column: 1 / -1;
-    grid-row: 2;
-    gap: 0.1rem;
+    position: absolute;
+    top: calc(100% - 0.1rem);
+    right: 0.65rem;
+    display: none;
+    min-width: 190px;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.25rem;
+    padding: 0.5rem;
+    border: 1px solid #27272a;
+    border-radius: 6px;
+    background: #121215;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+  }
+
+  .nav-links.is-open {
+    display: flex;
   }
 
   .nav-links a {
-    padding: 0.45rem 0.5rem;
-    font-size: 0.7rem;
+    justify-content: flex-start;
+    min-height: 42px;
+    padding: 0.65rem 0.75rem;
+    font-size: 0.78rem;
+  }
+
+  .nav-toggle {
+    display: grid;
+    flex: 0 0 36px;
+    width: 36px;
+    height: 36px;
+    place-items: center;
+    border: 1px solid #27272a;
+    border-radius: 50%;
+    background: #121215;
+    color: #e4e4e7;
+    cursor: pointer;
+  }
+
+  .nav-toggle:hover,
+  .nav-toggle:focus-visible {
+    border-color: #3f3f46;
+    background: #18181b;
   }
 
   .brand {
