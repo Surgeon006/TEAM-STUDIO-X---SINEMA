@@ -1,0 +1,2 @@
+/* Keep index.html's existing stylesheet URL working while sharing the landing page styles. */
+@import url("./landing.css");
