@@ -201,6 +201,10 @@ accountMenuToggle.addEventListener("click", () => {
   setAccountMenuOpen(accountMenuToggle.getAttribute("aria-expanded") !== "true");
 });
 
+// The subscription has its own page, so route there instead of leaving the profile overview selected.
+const subscriptionLink = accountSidebar.querySelector('.sidebar-link[href="#subscription"]');
+if (subscriptionLink) subscriptionLink.href = "subscription.html";
+
 accountSidebar.querySelectorAll(".sidebar-link, .sidebar-logout").forEach((link) => {
   link.addEventListener("click", () => setAccountMenuOpen(false));
 });
