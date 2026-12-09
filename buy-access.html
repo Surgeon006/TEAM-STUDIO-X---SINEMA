@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SINEMA — Buy Access</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="stylesheet" href="buy-access.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-left">
+      <a href="home.html" class="brand"><img src="logo.png" alt="SINEMA" /></a>
+    </div>
+
+    <nav class="nav-links" id="primaryNavigation" aria-label="Primary navigation">
+      <a href="home.html">HOME</a>
+      <a href="movies.html">MOVIES</a>
+      <a href="feed.html">FEED</a>
+      <a href="live.html" class="active" aria-current="page">LIVE</a>
+      <a href="you.html">YOU</a>
+    </nav>
+
+    <div class="topbar-right">
+      <div class="search-bar">
+        <button id="searchToggle" class="search-toggle" type="button" aria-label="Open search" aria-expanded="false" aria-controls="contentSearch">
+          <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+        </button>
+        <input id="contentSearch" type="search" placeholder="Search events" aria-label="Search events" tabindex="-1" />
+      </div>
+      <span class="user-greeting">Hi, Favour</span>
+      <button
+        id="navToggle"
+        class="nav-toggle"
+        type="button"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="primaryNavigation"
+      >
+        <i class="fa-solid fa-bars" aria-hidden="true"></i>
+      </button>
+    </div>
+  </header>
+
+  <main class="checkout-main">
+    <div class="checkout-heading">
+      <p class="checkout-breadcrumb"><a href="live.html">Event details</a><span>/</span> Buy access</p>
+      <h1>Buy access</h1>
+    </div>
+
+    <!-- Top Event Info + Order Summary -->
+    <section class="checkout-top-grid">
+      <div class="event-summary-col">
+        <article class="selected-event-card">
+          <img id="selectedEventImage" src="Championship Fight Night artwork.png" alt="Championship Fight Night" />
+          <div class="selected-event-copy">
+            <span class="event-status" id="selectedEventStatus">Upcoming</span>
+            <h2 id="selectedEventTitle">Championship Fight Night</h2>
+            <p class="event-category" id="selectedEventCategory">Sports / Boxing · Pay-per-view</p>
+            <p id="selectedEventDescription">Okafor vs Bello for the heavyweight title, live from the Eko Arena.</p>
+            <span class="event-date" id="selectedEventDate">Sat · 9:00 PM WAT</span>
+          </div>
+        </article>
+
+        <div class="included-box">
+          <h3>What's Included</h3>
+          <ul id="eventInclusions">
+            <li><i class="fa-solid fa-check"></i> Live stream of the full event, HD</li>
+            <li><i class="fa-solid fa-check"></i> Pre-fight commentary and post-fight press conference</li>
+            <li><i class="fa-solid fa-check"></i> 48-hour replay of the entire event</li>
+            <li><i class="fa-solid fa-check"></i> Watch on up to 2 devices at once</li>
+          </ul>
+          <p class="included-note">
+            Access is linked to your Cinema account and cannot be shared or transferred. Ages 16+. Purchases are separate from any subscription and non-refundable once the event starts.
+          </p>
+        </div>
+      </div>
+
+      <aside class="order-summary-card" aria-label="Order summary">
+        <h3>Order summary</h3>
+
+        <div class="summary-mini-event">
+          <img id="orderEventImage" src="Championship Fight Night artwork.png" alt="" />
+          <div>
+            <strong id="orderEventTitle">Championship Fight Night</strong>
+            <span id="orderEventDate">Sat · 9:00 PM WAT</span>
+          </div>
+        </div>
+
+        <div class="summary-lines">
+          <div class="summary-line">
+            <span>Access type</span>
+            <span>Pay-per-view</span>
+          </div>
+          <div class="summary-line">
+            <span>Event access</span>
+            <span id="orderEventPrice">$24.99</span>
+          </div>
+          <div class="summary-line">
+            <span>Processing fee</span>
+            <span id="orderProcessingFee">$0.75</span>
+          </div>
+          <div class="summary-line">
+            <span>VAT (7.5%)</span>
+            <span id="orderVat">$1.87</span>
+          </div>
+          <div class="summary-line total">
+            <span>Total payable</span>
+            <strong id="orderTotal">$27.61</strong>
+          </div>
+        </div>
+
+        <button type="button" class="btn-pay-now" id="payNowBtn" disabled>Pay now</button>
+        <p class="secure-payment">Demo checkout only — no payment is processed or card details stored.</p>
+      </aside>
+    </section>
+
+    <!-- Payment Method Section -->
+    <section class="payment-section" aria-label="Payment method">
+      <div class="payment-panel">
+        <h2>Payment method</h2>
+
+        <div class="method-list">
+          <div class="method-box">
+            <label class="method-header">
+              <span class="method-choice">
+                <input type="radio" name="payMethod" value="card" aria-controls="cardPaymentForm" aria-expanded="false" />
+                <span class="method-copy">
+                  <strong>Debit or credit card</strong>
+                  <small>Visa, Mastercard, Verve</small>
+                </span>
+              </span>
+              <span class="method-speed">Instant</span>
+            </label>
+          </div>
+
+          <div class="method-box">
+            <label class="method-header">
+              <span class="method-choice">
+                <input type="radio" name="payMethod" value="bank" />
+                <span class="method-copy">
+                  <strong>Bank transfer</strong>
+                  <small>Pay from any Nigerian bank app</small>
+                </span>
+              </span>
+              <span class="method-speed">Instant</span>
+            </label>
+          </div>
+
+          <div class="method-box">
+            <label class="method-header">
+              <span class="method-choice">
+                <input type="radio" name="payMethod" value="ussd" />
+                <span class="method-copy">
+                  <strong>USSD</strong>
+                  <small>Dial a code from your phone, no data needed</small>
+                </span>
+              </span>
+              <span class="method-speed">Instant</span>
+            </label>
+          </div>
+
+          <div class="method-box">
+            <label class="method-header">
+              <span class="method-choice">
+                <input type="radio" name="payMethod" value="wallet" />
+                <span class="method-copy">
+                  <strong>Mobile wallet</strong>
+                  <small>OPay, PalmPay, Paga</small>
+                </span>
+              </span>
+              <span class="method-speed">Instant</span>
+            </label>
+          </div>
+        </div>
+
+        <form class="card-fields" id="cardPaymentForm" hidden aria-hidden="true">
+          <div class="field-group">
+            <label for="cardNumber">Card number</label>
+            <input type="text" id="cardNumber" placeholder="0000 0000 0000 0000" inputmode="numeric" autocomplete="cc-number" maxlength="19" />
+          </div>
+
+          <div class="field-row-2">
+            <div class="field-group">
+              <label for="cardExpiry">Expiry date</label>
+              <input type="text" id="cardExpiry" placeholder="MM / YY" inputmode="numeric" autocomplete="cc-exp" maxlength="7" />
+            </div>
+            <div class="field-group">
+              <label for="cardCvv">CVV</label>
+              <input type="text" id="cardCvv" placeholder="•••" inputmode="numeric" autocomplete="cc-csc" maxlength="4" />
+            </div>
+          </div>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <dialog class="success-dialog" id="paymentSuccessDialog" aria-labelledby="successTitle" aria-describedby="successDescription">
+    <button class="success-dialog-close" type="button" aria-label="Close payment confirmation">
+      <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+    </button>
+    <section class="success-panel" aria-label="Purchase confirmation">
+      <div class="success-left">
+        <span class="success-badge"><i class="fa-solid fa-circle-check" aria-hidden="true"></i></span>
+        <h2 id="successTitle">Purchase successful</h2>
+        <p id="successDescription">
+          Demo confirmation only — no payment was processed and no ticket was issued.
+        </p>
+        <div class="success-actions">
+          <a href="live.html" class="btn-primary">Go to event</a>
+          <a href="you.html#tickets" class="btn-secondary">View my tickets</a>
+        </div>
+      </div>
+
+      <div class="success-ticket-preview">
+        <img id="successEventImage" src="Championship Fight Night artwork.png" alt="Championship Fight Night pass" />
+        <div>
+          <strong id="successEventTitle">Championship Fight Night</strong>
+          <span id="successEventDate">Sat · 9:00 PM WAT</span>
+          <div class="ticket-details">
+            <span>Access <strong>Demo only</strong></span>
+            <span>Stream opens <strong id="successStreamOpens">8:30 PM WAT</strong></span>
+            <span>Order ref. <strong id="successOrderReference">DEMO-CIN-48213</strong></span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </dialog>
+
+  <dialog class="payment-dialog" id="bankDetailsDialog" aria-labelledby="bankDetailsTitle" aria-describedby="bankDetailsNotice">
+    <button class="payment-dialog-close" type="button" aria-label="Close bank transfer details">
+      <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+    </button>
+    <div class="payment-detail-card">
+      <span class="payment-dialog-kicker">BANK TRANSFER</span>
+      <h2 id="bankDetailsTitle">Transfer details</h2>
+      <p class="payment-dialog-description">Use these details in your banking app to complete the transfer.</p>
+      <dl class="bank-details-list">
+        <div><dt>Bank</dt><dd>SINEMA Demo Bank</dd></div>
+        <div><dt>Account name</dt><dd>SINEMA Events (Demo)</dd></div>
+        <div><dt>Account number</dt><dd>0000000000</dd></div>
+        <div><dt>Amount</dt><dd id="bankTransferAmount">$27.61</dd></div>
+        <div><dt>Payment reference</dt><dd id="bankTransferReference">DEMO-CIN-48213</dd></div>
+      </dl>
+      <p class="payment-dialog-notice" id="bankDetailsNotice">Demo details only — no real bank transfer can be completed with this account.</p>
+      <button type="button" class="payment-dialog-done">Done</button>
+    </div>
+  </dialog>
+
+  <dialog class="payment-dialog" id="walletDialog" aria-labelledby="walletDialogTitle" aria-describedby="walletRedirectStatus">
+    <button class="payment-dialog-close" type="button" aria-label="Close mobile wallet options">
+      <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+    </button>
+    <div class="payment-detail-card">
+      <span class="payment-dialog-kicker">MOBILE WALLET</span>
+      <h2 id="walletDialogTitle">Choose your wallet</h2>
+      <p class="payment-dialog-description">Select a wallet to continue to its secure checkout.</p>
+      <div class="wallet-provider-list">
+        <button type="button" class="wallet-provider" data-wallet-provider="opay">OPay</button>
+        <button type="button" class="wallet-provider" data-wallet-provider="palmpay">PalmPay</button>
+        <button type="button" class="wallet-provider" data-wallet-provider="paga">Paga</button>
+      </div>
+      <p class="payment-dialog-notice" id="walletRedirectStatus" role="status">Wallet checkout requires a configured merchant payment endpoint.</p>
+    </div>
+  </dialog>
+
+  <footer class="sinema-footer">
+    <div class="footer-container">
+      <div class="footer-top">
+        <div class="footer-brand-col">
+          <a href="home.html" class="footer-brand"><img src="logo.png" alt="SINEMA" /></a>
+          <p class="footer-tagline">
+            Your daily destination for the latest in entertainment, music, celebrity news, movies and pop culture
+          </p>
+        </div>
+
+        <div class="footer-columns">
+          <div class="footer-col">
+            <h3>Explore</h3>
+            <ul>
+              <li><a href="home.html">Home</a></li>
+              <li><a href="movies.html">Movies</a></li>
+              <li><a href="feed.html">Feed</a></li>
+              <li><a href="live.html">Live</a></li>
+              <li><a href="you.html">You</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3>Legal</h3>
+            <ul>
+              <li><a href="#privacy">Privacy Police</a></li>
+              <li><a href="#terms">Terms of Use</a></li>
+              <li><a href="#cookies">Cookie Policy</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3>Connect With Us</h3>
+            <ul>
+              <li><a href="#instagram">Instagram</a></li>
+              <li><a href="#facebook">Facebook</a></li>
+              <li><a href="#x">X (Twitter)</a></li>
+              <li><a href="#tiktok">TikTok</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3>Contact</h3>
+            <ul>
+              <li><a href="tel:+234013422345">+234 01342-2345</a></li>
+              <li><a href="tel:+2349072811961">+234 9072-811-961</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-newsletter">
+        <h3>Stay Updated</h3>
+        <p>Get the latest entertainment news and updates delivered to your inbox</p>
+        <form class="newsletter-form" id="newsletterForm">
+          <input type="email" id="newsletterEmail" placeholder="Enter your email address" required />
+          <button type="submit" class="subscribe-btn">Suscribe</button>
+        </form>
+        <p class="newsletter-feedback" id="newsletterFeedback" hidden></p>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 Entertainment. ALL rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="buy-access.js"></script>
+</body>
+</html>

@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SINEMA — Your Profile</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="stylesheet" href="you.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-left">
+      <a href="home.html" class="brand"><img src="logo.png" alt="SINEMA" /></a>
+    </div>
+
+    <nav class="nav-links" id="primaryNavigation" aria-label="Primary navigation">
+      <a href="home.html">HOME</a>
+      <a href="movies.html">MOVIES</a>
+      <a href="live.html">LIVE</a>
+      <a href="you.html" class="active" aria-current="page">YOU</a>
+    </nav>
+
+    <div class="topbar-right">
+      <div class="search-bar">
+        <button id="searchToggle" class="search-toggle" type="button" aria-label="Open search" aria-expanded="false" aria-controls="contentSearch">
+          <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+        </button>
+        <input id="contentSearch" type="search" placeholder="Search titles" aria-label="Search titles" tabindex="-1" />
+      </div>
+      <span class="user-greeting" id="userGreeting">Hi, Favour</span>
+      <button
+        id="navToggle"
+        class="nav-toggle"
+        type="button"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="primaryNavigation"
+      >
+        <i class="fa-solid fa-bars" aria-hidden="true"></i>
+      </button>
+    </div>
+  </header>
+
+  <main class="account-main">
+    <div class="account-layout">
+      <!-- Left Sidebar -->
+      <aside class="account-sidebar" aria-label="Account menu">
+        <div class="sidebar-user">
+          <div class="avatar-circle"><i class="fa-regular fa-user"></i></div>
+          <div>
+            <strong id="sidebarGreeting">Hi, Favour</strong>
+            <span>Member account</span>
+          </div>
+        </div>
+
+        <button
+          type="button"
+          class="account-menu-toggle"
+          id="accountMenuToggle"
+          aria-label="Toggle account menu"
+          aria-expanded="false"
+          aria-controls="accountNavigation"
+        >
+          <i class="fa-solid fa-bars" aria-hidden="true"></i>
+          <span>Menu</span>
+        </button>
+
+        <nav class="sidebar-nav" id="accountNavigation">
+          <a href="you.html" class="sidebar-link active">
+            <i class="fa-regular fa-user"></i> Profile overview
+          </a>
+          <a href="downloads.html" class="sidebar-link">
+            <i class="fa-solid fa-download"></i> Downloads
+          </a>
+          <a href="#subscription" class="sidebar-link">
+            <i class="fa-regular fa-credit-card"></i> Subscription
+          </a>
+          <a href="#mylist" class="sidebar-link">
+            <i class="fa-regular fa-bookmark"></i> My List
+          </a>
+          <a href="#tickets" class="sidebar-link">
+            <i class="fa-solid fa-ticket"></i> My Tickets
+          </a>
+          <a href="#settings" class="sidebar-link">
+            <i class="fa-solid fa-gear"></i> Settings
+          </a>
+        </nav>
+
+        <a href="login.html" class="sidebar-logout">
+          <i class="fa-solid fa-arrow-right-from-bracket"></i> Log out
+        </a>
+      </aside>
+
+      <!-- Right Profile Content -->
+      <section class="profile-content">
+        <div class="section-top-bar">
+          <div>
+            <h1>Your profile</h1>
+            <p>Manage your account, subscription and preferences</p>
+          </div>
+          <button type="button" class="btn-outline-sm" id="editProfileBtn">
+            <i class="fa-solid fa-pen"></i> Edit Profile
+          </button>
+        </div>
+        <p id="searchEmptyState" class="profile-search-feedback" role="status" hidden>
+          No titles match your search.
+        </p>
+
+        <!-- Subscription Card -->
+        <article class="plan-banner">
+          <div>
+            <div class="plan-title-row">
+              <h2><img src="logo.png" alt="SINEMA" /> Premium</h2>
+              <span class="status-pill">ACTIVE</span>
+            </div>
+            <p class="plan-desc">Your front-row pass to everything you love.</p>
+            <p class="plan-specs">4K Ultra HD • Ad-free viewing • 4 screens</p>
+          </div>
+          <a href="#subscription" class="btn-outline-sm">Manage plan</a>
+        </article>
+
+        <!-- Downloads Preview -->
+        <section class="profile-block" data-title-section>
+          <div class="block-head">
+            <div class="downloads-heading">
+              <h2>Downloads</h2>
+              <span class="download-title-count">1 title</span>
+            </div>
+            <a href="downloads.html" class="block-link">Manage downloads</a>
+          </div>
+
+          <div class="download-preview-card profile-title-card">
+            <div class="download-preview-main">
+              <img src="Blackwidow.png" alt="Black Widow" />
+              <div class="download-preview-info">
+                <h3>Black Widow</h3>
+                <p><i class="fa-solid fa-download" aria-hidden="true"></i> Movie • 2h 14m • <span id="downloadQualityLabel">HD</span></p>
+                <span class="offline-ready">Ready to watch offline</span>
+              </div>
+              <div class="download-preview-actions">
+                <button type="button" class="icon-action" aria-label="Play download"><i class="fa-solid fa-play"></i></button>
+                <button type="button" class="icon-action" aria-label="Delete download"><i class="fa-regular fa-trash-can"></i></button>
+              </div>
+            </div>
+            <div class="download-storage">
+              <span class="download-storage-label" id="downloadStorageLabel">Download storage</span>
+              <div
+                class="download-storage-bar"
+                role="progressbar"
+                aria-labelledby="downloadStorageLabel"
+                aria-valuemin="0"
+                aria-valuemax="100"
+                aria-valuenow="12"
+              >
+                <span></span>
+              </div>
+              <span class="download-storage-used">1.2 GB used</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- My List -->
+        <section class="profile-block" id="mylist" data-title-section>
+          <div class="block-head">
+            <h2>My List</h2>
+            <a href="#all-mylist" class="block-link">View all</a>
+          </div>
+
+          <div class="mylist-grid">
+            <article class="mylist-card profile-title-card">
+              <img src="spiderman.png" alt="Spider-Man: Brand New Day" />
+              <div class="mylist-meta">
+                <h3>Spider-Man: Brand New Day</h3>
+                <span>Coming soon</span>
+              </div>
+            </article>
+
+            <article class="mylist-card profile-title-card">
+              <img src="Avengers.png" alt="Avengers: Doomsday" />
+              <div class="mylist-meta">
+                <h3>Avengers: Doomsday</h3>
+                <span>Coming soon</span>
+              </div>
+            </article>
+
+            <article class="mylist-card profile-title-card">
+              <img src="Devil.png" alt="The Devil Wears Prada 2" />
+              <div class="mylist-meta">
+                <h3>The Devil Wears Prada 2</h3>
+                <span>Coming soon</span>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- Settings -->
+        <section class="profile-block" id="settings">
+          <div class="block-head">
+            <h2>Settings</h2>
+            <a href="#all-settings" class="block-link">All settings</a>
+          </div>
+
+          <div class="settings-list">
+            <details class="settings-disclosure" id="accountSettings">
+              <summary class="settings-row">
+                <div>
+                  <h3>Account &amp; security</h3>
+                  <p>Manage your profile details and password</p>
+                </div>
+                <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+              </summary>
+              <form class="account-settings-form" id="accountForm">
+                <label>
+                  Display name
+                  <input id="profileName" name="name" type="text" autocomplete="name" required />
+                </label>
+                <label>
+                  Contact email
+                  <input id="profileEmail" name="email" type="email" autocomplete="email" />
+                </label>
+                <label>
+                  Mobile number
+                  <input id="profilePhone" name="phone" type="tel" autocomplete="tel" />
+                </label>
+                <div class="account-form-actions">
+                  <button type="submit" class="btn-outline-sm">Save profile</button>
+                  <a href="password-reset.html">Reset password</a>
+                </div>
+                <p class="settings-feedback" id="accountFeedback" role="status" hidden></p>
+              </form>
+            </details>
+
+            <div class="settings-row">
+              <div>
+                <h3>Language</h3>
+                <p>Choose the language used across all SINEMA screens</p>
+              </div>
+              <select class="settings-select" id="languageSelect" aria-label="Display language">
+                <option value="English">English</option>
+                <option value="French">French</option>
+                <option value="Spanish">Spanish</option>
+                <option value="Yoruba">Yoruba</option>
+                <option value="Igbo">Igbo</option>
+                <option value="Hausa">Hausa</option>
+              </select>
+            </div>
+
+            <div class="settings-row playback-device-row">
+              <div>
+                <h3>Playback &amp; devices</h3>
+                <p>Streaming quality, autoplay and connected devices</p>
+              </div>
+              <span class="settings-value">Auto • 4K HDR <i class="fa-solid fa-chevron-right"></i></span>
+            </div>
+
+            <div class="settings-row">
+              <div>
+                <h3>Download quality</h3>
+                <p>Choose the quality used for offline downloads</p>
+              </div>
+              <select class="settings-select" id="downloadQualitySelect" aria-label="Download quality">
+                <option value="Standard">Standard</option>
+                <option value="HD" selected>HD</option>
+                <option value="Full HD">Full HD</option>
+                <option value="4K HDR">4K HDR</option>
+              </select>
+            </div>
+            <p class="settings-feedback settings-list-feedback" id="preferencesFeedback" role="status" hidden></p>
+          </div>
+        </section>
+      </section>
+    </div>
+  </main>
+
+  <footer class="sinema-footer">
+    <div class="footer-container">
+      <div class="footer-top">
+        <div class="footer-brand-col">
+          <a href="home.html" class="footer-brand"><img src="logo.png" alt="SINEMA" /></a>
+          <p class="footer-tagline">
+            Your daily destination for the latest in entertainment, music, celebrity news, movies and pop culture
+          </p>
+        </div>
+
+        <div class="footer-columns">
+          <div class="footer-col">
+            <h3>Explore</h3>
+            <ul>
+              <li><a href="home.html">Home</a></li>
+              <li><a href="movies.html">Movies</a></li>
+              <li><a href="#feed">Feed</a></li>
+              <li><a href="live.html">Live</a></li>
+              <li><a href="you.html">You</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3>Legal</h3>
+            <ul>
+              <li><a href="#privacy">Privacy Police</a></li>
+              <li><a href="#terms">Terms of Use</a></li>
+              <li><a href="#cookies">Cookie Policy</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3>Connect With Us</h3>
+            <ul>
+              <li><a href="#instagram">Instagram</a></li>
+              <li><a href="#facebook">Facebook</a></li>
+              <li><a href="#x">X (Twitter)</a></li>
+              <li><a href="#tiktok">TikTok</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3>Contact</h3>
+            <ul>
+              <li><a href="tel:+2349024529401">+234 902-452-9401</a></li>
+              <li><a href="tel:+2349072811961">+234 9072-811-961</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-newsletter">
+        <h3>Stay Updated</h3>
+        <p>Get the latest entertainment news and updates delivered to your inbox</p>
+        <form class="newsletter-form" id="newsletterForm">
+          <input type="email" id="newsletterEmail" placeholder="Enter your email address" required />
+          <button type="submit" class="subscribe-btn">Suscribe</button>
+        </form>
+        <p class="newsletter-feedback" id="newsletterFeedback" hidden></p>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 Entertainment. ALL rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="i18n.js"></script>
+  <script src="you.js"></script>
+</body>
+</html>
