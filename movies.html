@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SINEMA: Movies</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="stylesheet" href="movies.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-left">
+      <a href="home.html" class="brand"><span><img src="logo.png" alt="Sinema Logo" /></span></a>
+    </div>
+
+    <nav class="nav-links" id="primaryNavigation" aria-label="Primary navigation">
+      <a href="home.html">HOME</a>
+      <a href="movies.html" class="active" aria-current="page">MOVIES</a>
+      <a href="live.html">LIVE</a>
+      <a href="login.html">YOU</a>
+    </nav>
+
+    <div class="topbar-right">
+      <div class="search-bar">
+        <button id="searchToggle" class="search-toggle" type="button" aria-label="Open search" aria-expanded="false" aria-controls="contentSearch">
+          <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+        </button>
+        <input id="contentSearch" type="search" placeholder="Search titles" aria-label="Search titles" tabindex="-1" />
+      </div>
+      <span class="user-greeting">Hi, Favour</span>
+      <button
+        id="navToggle"
+        class="nav-toggle"
+        type="button"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="primaryNavigation"
+      >
+        <i class="fa-solid fa-bars" aria-hidden="true"></i>
+      </button>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <!-- Featured Movie Carousel -->
+    <section class="movies-hero" aria-label="Featured movies">
+      <div class="movie-banner-track" id="movieBannerTrack">
+        <article class="movie-banner-slide" data-banner-slide>
+          <img src="2.png" alt="MobLand" class="movies-hero-img" />
+          <div class="movies-hero-overlay">
+            <h1>MOBLAND</h1>
+            <div class="hero-meta-row">
+              <span class="rating-pill">8.9</span>
+              <span>2025</span>
+              <span>•</span>
+              <span>PG 13</span>
+              <span>•</span>
+              <span>English</span>
+              <span>•</span>
+              <span>1h 55m</span>
+            </div>
+            <p class="movies-hero-desc">
+              When two rival London crime families go to war, fixer Harry Da Souza is caught between powerful bosses and the people he loves. In this world, one wrong move can shatter an empire.
+            </p>
+            <div class="hero-btn-group">
+              <button type="button" class="btn-primary">
+                <i class="fa-solid fa-play"></i> Watch Now
+              </button>
+              <button type="button" class="btn-secondary">
+                <i class="fa-solid fa-plus"></i> My List
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie-banner-slide" data-banner-slide>
+          <img src="Blackwidow.png" alt="Black Widow" class="movies-hero-img" />
+          <div class="movies-hero-overlay">
+            <h1>BLACK WIDOW</h1>
+            <div class="hero-meta-row">
+              <span class="rating-pill">6.6</span>
+              <span>2021</span>
+              <span>•</span>
+              <span>PG 13</span>
+              <span>•</span>
+              <span>English</span>
+              <span>•</span>
+              <span>2h 14m</span>
+            </div>
+            <p class="movies-hero-desc">
+              Haunted by the choices that made her an assassin, Natasha Romanoff reunites with the family she left behind. Together, they take on the Red Room and the force still controlling Black Widows around the world.
+            </p>
+            <div class="hero-btn-group">
+              <button type="button" class="btn-primary">
+                <i class="fa-solid fa-play"></i> Watch Now
+              </button>
+              <button type="button" class="btn-secondary">
+                <i class="fa-solid fa-plus"></i> My List
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie-banner-slide" data-banner-slide>
+          <img src="Avengers.png" alt="Avengers: Doomsday" class="movies-hero-img" />
+          <div class="movies-hero-overlay">
+            <h1>AVENGERS: DOOMSDAY</h1>
+            <p class="movies-hero-desc">Earth's mightiest heroes face a threat powerful enough to change everything. Old allies and new champions must unite before the world they know is gone.</p>
+            <div class="hero-btn-group">
+              <button type="button" class="btn-primary">
+                <i class="fa-solid fa-play"></i> Watch Now
+              </button>
+              <button type="button" class="btn-secondary">
+                <i class="fa-solid fa-plus"></i> My List
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie-banner-slide" data-banner-slide>
+          <img src="Dune 2 Film Poster.jpeg" alt="Dune: Part Two" class="movies-hero-img" />
+          <div class="movies-hero-overlay">
+            <h1>DUNE: PART TWO</h1>
+            <p class="movies-hero-desc">Paul Atreides joins forces with Chani and the Fremen, seeking justice against the conspirators who destroyed his family. As prophecy and power close in, he must choose between love and the fate of the universe.</p>
+            <div class="hero-btn-group">
+              <button type="button" class="btn-primary">
+                <i class="fa-solid fa-play"></i> Watch Now
+              </button>
+              <button type="button" class="btn-secondary">
+                <i class="fa-solid fa-plus"></i> My List
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie-banner-slide" data-banner-slide>
+          <img src="Devil.png" alt="The Devil Wears Prada" class="movies-hero-img" />
+          <div class="movies-hero-overlay">
+            <h1>THE DEVIL WEARS PRADA</h1>
+            <p class="movies-hero-desc">Fresh out of college, Andy Sachs lands a job at Runway magazine, where she works under the exacting Miranda Priestly. Ambition opens doors, but the pressure of the fashion world could cost Andy more than she expects.</p>
+            <div class="hero-btn-group">
+              <button type="button" class="btn-primary">
+                <i class="fa-solid fa-play"></i> Watch Now
+              </button>
+              <button type="button" class="btn-secondary">
+                <i class="fa-solid fa-plus"></i> My List
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie-banner-slide" data-banner-slide>
+          <img src="spiderman.png" alt="Spider Man: Brand New Day" class="movies-hero-img" />
+          <div class="movies-hero-overlay">
+            <h1>SPIDER MAN: BRAND NEW DAY</h1>
+            <p class="movies-hero-desc">Peter Parker swings into a new chapter as danger rises across New York City. With everything on the line, he must discover what kind of hero the city needs now.</p>
+            <div class="hero-btn-group">
+              <button type="button" class="btn-primary">
+                <i class="fa-solid fa-play"></i> Watch Now
+              </button>
+              <button type="button" class="btn-secondary">
+                <i class="fa-solid fa-plus"></i> My List
+              </button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="banner-dots" role="tablist" aria-label="Featured movie slides">
+        <button class="banner-dot active" type="button" aria-label="Show MobLand slide" aria-current="true"></button>
+        <button class="banner-dot" type="button" aria-label="Show Black Widow slide" aria-current="false"></button>
+        <button class="banner-dot" type="button" aria-label="Show Avengers: Doomsday slide" aria-current="false"></button>
+        <button class="banner-dot" type="button" aria-label="Show Dune: Part Two slide" aria-current="false"></button>
+        <button class="banner-dot" type="button" aria-label="Show The Devil Wears Prada slide" aria-current="false"></button>
+        <button class="banner-dot" type="button" aria-label="Show Spider Man: Brand New Day slide" aria-current="false"></button>
+      </div>
+
+      <div class="genre-pills" role="group" aria-label="Movie genres">
+        <button type="button" class="genre-pill active" data-genre="all" aria-pressed="true">All</button>
+        <button type="button" class="genre-pill" data-genre="action" aria-pressed="false">Action</button>
+        <button type="button" class="genre-pill" data-genre="horror" aria-pressed="false">Horror</button>
+        <button type="button" class="genre-pill" data-genre="comedy" aria-pressed="false">Comedy</button>
+        <button type="button" class="genre-pill" data-genre="anime" aria-pressed="false">Anime</button>
+        <button type="button" class="genre-pill" data-genre="crime" aria-pressed="false">Crime</button>
+        <button type="button" class="genre-pill" data-genre="romance" aria-pressed="false">Romance</button>
+        <button type="button" class="genre-pill" data-genre="kids-family" aria-pressed="false">Kids &amp; Family</button>
+        <button type="button" class="genre-pill" data-genre="sports" aria-pressed="false">Sports</button>
+        <button type="button" class="genre-pill" data-genre="sci-fi" aria-pressed="false">Sci Fi</button>
+        <button type="button" class="genre-pill" data-genre="thrillers" aria-pressed="false">Thrillers</button>
+        <button type="button" class="genre-pill" data-genre="stand-up" aria-pressed="false">Stand up</button>
+        <button type="button" class="genre-pill" data-genre="dramas" aria-pressed="false">Dramas</button>
+        <button type="button" class="genre-pill" data-genre="fantasy" aria-pressed="false">Fantasy</button>
+      </div>
+    </section>
+
+    <!-- Continue Watching -->
+    <section class="shelf-section" data-shelf>
+      <div class="shelf-header">
+        <h2>Continue Watching</h2>
+        <div class="shelf-controls">
+          <button type="button" class="scroll-btn prev-btn" aria-label="Scroll left"><i class="fa-solid fa-chevron-left"></i></button>
+          <button type="button" class="scroll-btn next-btn" aria-label="Scroll right"><i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+      </div>
+      <div class="horizontal-track">
+        <article class="media-card" data-genres="action crime thrillers"><img src="Frame 17.png" alt="Nightfall Protocol" /><div class="progress-bar"><span style="width: 65%;"></span></div><p class="card-title">Nightfall Protocol</p></article>
+        <article class="media-card" data-genres="action sci-fi"><img src="Frame 18.png" alt="Red Horizon" /><div class="progress-bar"><span style="width: 30%;"></span></div><p class="card-title">Red Horizon</p></article>
+        <article class="media-card" data-genres="sci-fi thrillers"><img src="Frame 19.png" alt="The Last Signal" /><div class="progress-bar"><span style="width: 80%;"></span></div><p class="card-title">The Last Signal</p></article>
+        <article class="media-card" data-genres="crime thrillers dramas"><img src="Frame 20.png" alt="Shadow District" /><div class="progress-bar"><span style="width: 45%;"></span></div><p class="card-title">Shadow District</p></article>
+        <article class="media-card" data-genres="action sci-fi"><img src="Frame 17 (1).png" alt="Echoes of Steel" /><div class="progress-bar"><span style="width: 55%;"></span></div><p class="card-title">Echoes of Steel</p></article>
+        <article class="media-card" data-genres="romance dramas"><img src="Frame 18 (2).png" alt="Silver Meridian" /><div class="progress-bar"><span style="width: 20%;"></span></div><p class="card-title">Silver Meridian</p></article>
+        <article class="media-card" data-genres="sci-fi fantasy anime"><img src="Frame 19 (1).png" alt="Farpoint" /><div class="progress-bar"><span style="width: 10%;"></span></div><p class="card-title">Farpoint</p></article>
+        <article class="media-card" data-genres="dramas romance"><img src="Frame 20 (1).png" alt="Last Departure" /><div class="progress-bar"><span style="width: 35%;"></span></div><p class="card-title">Last Departure</p></article>
+      </div>
+    </section>
+
+    <!-- Trending: Top 10 TV Shows Today -->
+    <section class="shelf-section" data-shelf>
+      <div class="shelf-header">
+        <h2>Trending: Top 10 TV Shows Today</h2>
+        <div class="shelf-controls">
+          <button type="button" class="scroll-btn prev-btn" aria-label="Scroll left"><i class="fa-solid fa-chevron-left"></i></button>
+          <button type="button" class="scroll-btn next-btn" aria-label="Scroll right"><i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+      </div>
+      <div class="horizontal-track">
+        <article class="media-card" data-genres="comedy stand-up"><span class="rank-badge">1</span><img src="Body Show.png" alt="The Body Show" /><p class="card-title">The Body Show</p></article>
+        <article class="media-card" data-genres="comedy kids-family"><span class="rank-badge">2</span><img src="Dancing with the stars.png" alt="Dancing with the Stars" /><p class="card-title">Dancing with the Stars</p></article>
+        <article class="media-card" data-genres="fantasy dramas"><span class="rank-badge">3</span><img src="Frame 19.png" alt="Crown of Ash" /><p class="card-title">Crown of Ash</p></article>
+        <article class="media-card" data-genres="crime thrillers"><span class="rank-badge">4</span><img src="Frame 20.png" alt="Silent Witness" /><p class="card-title">Silent Witness</p></article>
+        <article class="media-card" data-genres="crime thrillers"><span class="rank-badge">5</span><img src="Frame 17 (1).png" alt="Midnight Verdict" /><p class="card-title">Midnight Verdict</p></article>
+        <article class="media-card" data-genres="horror thrillers"><span class="rank-badge">6</span><img src="10.png" alt="Mystery series" /><p class="card-title">Mystery series</p></article>
+        <article class="media-card" data-genres="crime dramas"><span class="rank-badge">7</span><img src="Frame 19 (1).png" alt="The Ember Case" /><p class="card-title">The Ember Case</p></article>
+        <article class="media-card" data-genres="sci-fi fantasy anime"><span class="rank-badge">8</span><img src="Frame 20 (1).png" alt="Northstar" /><p class="card-title">Northstar</p></article>
+        <article class="media-card" data-genres="crime thrillers"><span class="rank-badge">9</span><img src="Frame 17.png" alt="The Amber Room" /><p class="card-title">The Amber Room</p></article>
+        <article class="media-card" data-genres="romance dramas"><span class="rank-badge">10</span><img src="Frame 18.png" alt="Distant Shores" /><p class="card-title">Distant Shores</p></article>
+      </div>
+    </section>
+
+    <!-- Today's Top Picks for You -->
+    <section class="shelf-section" data-shelf>
+      <div class="shelf-header">
+        <h2>Today's Top Picks for You</h2>
+        <div class="shelf-controls">
+          <button type="button" class="scroll-btn prev-btn" aria-label="Scroll left"><i class="fa-solid fa-chevron-left"></i></button>
+          <button type="button" class="scroll-btn next-btn" aria-label="Scroll right"><i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+      </div>
+      <div class="horizontal-track">
+        <article class="media-card" data-genres="comedy romance dramas"><img src="29.png" alt="The Devil Wears Prada" /><p class="card-title">The Devil Wears Prada</p></article>
+        <article class="media-card" data-genres="action sci-fi fantasy kids-family"><img src="Avengers.png" alt="Avengers: Doomsday" /><p class="card-title">Avengers: Doomsday</p></article>
+        <article class="media-card" data-genres="action sci-fi fantasy dramas"><img src="Dune 2 Film Poster.jpeg" alt="Dune: Part Two" /><p class="card-title">Dune: Part Two</p></article>
+        <article class="media-card" data-genres="action sci-fi kids-family"><img src="spiderman.png" alt="Spider Man: Brand New Day" /><p class="card-title">Spider Man: Brand New Day</p></article>
+      </div>
+    </section>
+
+    <!-- Now on Sinema -->
+    <section class="shelf-section" data-shelf>
+      <div class="shelf-header">
+        <h2>Now on Sinema</h2>
+        <div class="shelf-controls">
+          <button type="button" class="scroll-btn prev-btn" aria-label="Scroll left"><i class="fa-solid fa-chevron-left"></i></button>
+          <button type="button" class="scroll-btn next-btn" aria-label="Scroll right"><i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+      </div>
+      <div class="horizontal-track">
+        <article class="media-card" data-genres="crime action thrillers dramas"><img src="4.png" alt="MobLand" /><p class="card-title">MobLand</p></article>
+        <article class="media-card" data-genres="action crime thrillers"><img src="Blackwidow.png" alt="Black Widow" /><p class="card-title">Black Widow</p></article>
+        <article class="media-card" data-genres="comedy romance dramas"><img src="Devil.png" alt="The Devil Wears Prada" /><p class="card-title">The Devil Wears Prada</p></article>
+        <article class="media-card" data-genres="action sci-fi fantasy dramas"><img src="Frame 27.png" alt="Dune: Part Two" /><p class="card-title">Dune: Part Two</p></article>
+      </div>
+    </section>
+
+    <!-- Because You Watched Mentalist -->
+    <section class="shelf-section" data-shelf>
+      <div class="shelf-header">
+        <h2>Because You Watched Mentalist</h2>
+        <div class="shelf-controls">
+          <button type="button" class="scroll-btn prev-btn" aria-label="Scroll left"><i class="fa-solid fa-chevron-left"></i></button>
+          <button type="button" class="scroll-btn next-btn" aria-label="Scroll right"><i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+      </div>
+      <div class="horizontal-track">
+        <article class="media-card" data-genres="comedy stand-up"><img src="Live comedy show.png" alt="Live comedy show" /><p class="card-title">Live comedy show</p></article>
+        <article class="media-card" data-genres="dramas"><img src="Live film conversation.png" alt="Live film conversation" /><p class="card-title">Live film conversation</p></article>
+        <article class="media-card" data-genres="sports"><img src="Live football match.png" alt="Live football match" /><p class="card-title">Live football match</p></article>
+        <article class="media-card" data-genres="dramas"><img src="Live music performance.png" alt="Live music performance" /><p class="card-title">Live music performance</p></article>
+      </div>
+    </section>
+
+    <!-- Upcoming Live Events -->
+    <section class="shelf-section" data-shelf>
+      <div class="shelf-header">
+        <h2>Upcoming Live Events</h2>
+        <div class="shelf-controls">
+          <button type="button" class="scroll-btn prev-btn" aria-label="Scroll left"><i class="fa-solid fa-chevron-left"></i></button>
+          <button type="button" class="scroll-btn next-btn" aria-label="Scroll right"><i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+      </div>
+      <div class="horizontal-track">
+        <article class="media-card"><img src="Upcoming movie premiere.png" alt="Upcoming movie premiere" /><p class="card-title">Upcoming movie premiere</p></article>
+        <article class="media-card" data-genres="action sports"><img src="Upcoming boxing event.png" alt="Upcoming boxing event" /><p class="card-title">Upcoming boxing event</p></article>
+        <article class="media-card"><img src="Upcoming acoustic session.png" alt="Upcoming acoustic session" /><p class="card-title">Upcoming acoustic session</p></article>
+        <article class="media-card" data-genres="sports"><img src="Live football match.png" alt="Upcoming football match" /><p class="card-title">Upcoming football match</p></article>
+      </div>
+    </section>
+
+    <!-- Popular in Nigeria -->
+    <section class="shelf-section" data-shelf>
+      <div class="shelf-header">
+        <h2>Popular in Nigeria</h2>
+        <div class="shelf-controls">
+          <button type="button" class="scroll-btn prev-btn" aria-label="Scroll left"><i class="fa-solid fa-chevron-left"></i></button>
+          <button type="button" class="scroll-btn next-btn" aria-label="Scroll right"><i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+      </div>
+      <div class="horizontal-track">
+        <article class="media-card" data-genres="dramas romance comedy"><img src="30.png" alt="The Next Chapter" /><p class="card-title">The Next Chapter</p></article>
+        <article class="media-card" data-genres="comedy stand-up"><img src="Body Show.png" alt="The Body Show" /><p class="card-title">The Body Show</p></article>
+        <article class="media-card" data-genres="comedy kids-family"><img src="Dancing with the stars.png" alt="Dancing with the Stars" /><p class="card-title">Dancing with the Stars</p></article>
+        <article class="media-card" data-genres="dramas romance fantasy"><img src="Frame 17 (1).png" alt="Royal Bloodline" /><p class="card-title">Royal Bloodline</p></article>
+      </div>
+    </section>
+
+    <!-- Critically Acclaimed Bingeworthy TV Dramas -->
+    <section class="shelf-section" data-shelf>
+      <div class="shelf-header">
+        <h2>Critically Acclaimed Bingeworthy TV Dramas</h2>
+        <div class="shelf-controls">
+          <button type="button" class="scroll-btn prev-btn" aria-label="Scroll left"><i class="fa-solid fa-chevron-left"></i></button>
+          <button type="button" class="scroll-btn next-btn" aria-label="Scroll right"><i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+      </div>
+      <div class="horizontal-track">
+        <article class="media-card" data-genres="dramas"><img src="26.png" alt="The Crown" /><p class="card-title">The Crown</p></article>
+        <article class="media-card" data-genres="horror sci-fi dramas action thrillers"><img src="Frame 17.png" alt="The Last of Us" /><p class="card-title">The Last of Us</p></article>
+        <article class="media-card" data-genres="horror dramas thrillers crime"><img src="Frame 18.png" alt="Squid Game 3" /><p class="card-title">Squid Game 3</p></article>
+        <article class="media-card" data-genres="sci-fi action thrillers anime"><img src="Frame 19.png" alt="Alice in Borderland" /><p class="card-title">Alice in Borderland</p></article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="sinema-footer">
+    <div class="footer-container">
+      <div class="footer-top">
+        <div class="footer-brand-col">
+          <a href="home.html" class="footer-brand"><img src="logo.png" alt="Sinema" /></a>
+          <p class="footer-tagline">
+            Your daily destination for the latest in entertainment, music, celebrity news, movies and pop culture
+          </p>
+        </div>
+
+        <div class="footer-columns">
+          <div class="footer-col">
+            <h3>Explore</h3>
+            <ul>
+              <li><a href="home.html">Home</a></li>
+              <li><a href="movies.html">Movies</a></li>
+              <li><a href="#feed">Feed</a></li>
+              <li><a href="live.html">Live</a></li>
+              <li><a href="#you">You</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3>Legal</h3>
+            <ul>
+              <li><a href="#privacy">Privacy Police</a></li>
+              <li><a href="#terms">Terms of Use</a></li>
+              <li><a href="#cookies">Cookie Policy</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3>Connect With Us</h3>
+            <ul>
+              <li><a href="#instagram">Instagram</a></li>
+              <li><a href="#facebook">Facebook</a></li>
+              <li><a href="#x">X (Twitter)</a></li>
+              <li><a href="#tiktok">TikTok</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3>Contact</h3>
+            <ul>
+              <li><a href="tel:+2349024529401">+234 902-452-9401</a></li>
+              <li><a href="tel:+2349072811961">+234 9072 811 961</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-newsletter">
+        <h3>Stay Updated</h3>
+        <p>Get the latest entertainment news and updates delivered to your inbox</p>
+        <form class="newsletter-form" id="newsletterForm">
+          <input type="email" id="newsletterEmail" placeholder="Enter your email address" required />
+          <button type="submit" class="subscribe-btn">Suscribe</button>
+        </form>
+        <p class="newsletter-feedback" id="newsletterFeedback" hidden></p>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 Entertainment. ALL rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="i18n.js"></script>
+  <script src="movies.js"></script>
+</body>
+</html>

@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SINEMA: Live Pay Per View</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="stylesheet" href="live.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-left">
+      <a href="login.html" class="brand"><span><img src="logo.png" alt="Sinema Logo" /></span></a>
+    </div>
+
+    <nav class="nav-links" id="primaryNavigation" aria-label="Primary navigation">
+      <a href="home.html">HOME</a>
+      <a href="movies.html">MOVIES</a>
+      <a href="live.html" class="active" aria-current="page">LIVE</a>
+      <a href="you.html">YOU</a>
+    </nav>
+
+    <div class="topbar-right">
+      <div class="search-bar">
+        <button id="searchToggle" class="search-toggle" type="button" aria-label="Open search" aria-expanded="false" aria-controls="contentSearch">
+          <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+        </button>
+        <input id="contentSearch" type="search" placeholder="Search events" aria-label="Search events" tabindex="-1" />
+      </div>
+      <span class="user-greeting">Hi, Favour</span>
+      <button
+        id="navToggle"
+        class="nav-toggle"
+        type="button"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="primaryNavigation"
+      >
+        <i class="fa-solid fa-bars" aria-hidden="true"></i>
+      </button>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <div class="ppv-wrapper">
+      <div class="ppv-top-heading">
+        <div class="ppv-heading-copy">
+          <p class="ppv-eyebrow">LIVE &amp; EXCLUSIVE</p>
+          <h1>Big moments. Front row access.</h1>
+        </div>
+        <button type="button" class="ticket-action">My Ticket</button>
+      </div>
+
+      <!-- Category Filter Tabs -->
+      <div class="ppv-tabs" role="tablist" aria-label="Live event categories">
+        <button type="button" class="ppv-tab active" data-category="all">All events</button>
+        <button type="button" class="ppv-tab" data-category="concerts">Concerts</button>
+        <button type="button" class="ppv-tab" data-category="sports">Sports</button>
+        <button type="button" class="ppv-tab" data-category="comedy">Comedy</button>
+        <button type="button" class="ppv-tab" data-category="premieres">Theater & premieres</button>
+      </div>
+
+      <!-- Featured PPV Hero -->
+      <section class="ppv-hero-card" data-event-category="concerts" aria-label="Featured Pay Per View Event">
+        <img src="Afrobeats%20Live_%20Lagos%20artwork.png" alt="Afrobeats Live: Lagos after dark" />
+        <div class="ppv-hero-content">
+          <h2>Afrobeats Live: Lagos after dark</h2>
+          <p class="ppv-hero-sub">Live concert stream • Eko Convention Centre</p>
+          <p class="ppv-price">$14.99</p>
+          <div class="ppv-hero-actions">
+            <button type="button" class="btn-primary ppv-buy-btn" data-event-id="afrobeats-live-after-dark">
+              Get access
+            </button>
+            <button type="button" class="btn-secondary">Event details</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Info Strip -->
+      <div class="ppv-notice-bar">
+        <div class="ppv-notice-copy">
+          <i class="fa-solid fa-ticket" aria-hidden="true"></i>
+          <span>Your next front row moment starts here. Unlock single live broadcasts with instant replay access.</span>
+        </div>
+        <button type="button" class="ticket-action">View Ticket</button>
+      </div>
+
+      <!-- Live Now (3 Cards) -->
+      <section class="ppv-section">
+        <div class="ppv-section-head">
+          <h2>Live now</h2>
+        </div>
+
+        <div class="ppv-grid-3">
+          <article class="event-card" data-event-category="concerts">
+            <div class="event-thumb-wrap">
+              <span class="live-pill">LIVE</span>
+              <img src="Afrobeats Live_ Lagos artwork.png" alt="Afrobeats Live: Lagos" />
+            </div>
+            <div class="event-body">
+              <span class="event-meta">Concert • Streaming now</span>
+              <h3>Afrobeats Live: Lagos</h3>
+              <div class="event-footer">
+                <span class="event-price">$14.99</span>
+                <button type="button" class="btn-buy-sm ppv-buy-btn" data-event-id="afrobeats-live-lagos">Buy access</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="event-card" data-event-category="sports">
+            <div class="event-thumb-wrap">
+              <span class="live-pill">LIVE</span>
+              <img src="Friday Night Football artwork.png" alt="Friday Night Football" />
+            </div>
+            <div class="event-body">
+              <span class="event-meta">Sports • Matchday Live</span>
+              <h3>Friday Night Football</h3>
+              <div class="event-footer">
+                <span class="event-price">$9.99</span>
+                <button type="button" class="btn-buy-sm ppv-buy-btn" data-event-id="friday-night-football">Buy access</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="event-card" data-event-category="premieres">
+            <div class="event-thumb-wrap">
+              <span class="live-pill">LIVE</span>
+              <img src="Dancing with the Stars artwork.png" alt="Big Brother Naija" />
+            </div>
+            <div class="event-body">
+              <span class="event-meta">Reality • 24/7 Live Feed</span>
+              <h3>Big Brother Naija</h3>
+              <div class="event-footer">
+                <span class="event-price">$3.99</span>
+                <button type="button" class="btn-buy-sm ppv-buy-btn" data-event-id="big-brother-naija">Buy access</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Coming Up Next (6 Cards) -->
+      <section class="ppv-section">
+        <div class="ppv-section-head">
+          <h2>Coming up next</h2>
+        </div>
+
+        <div class="ppv-grid-3">
+          <article class="event-card" data-event-category="sports">
+            <div class="event-thumb-wrap">
+              <img src="Championship Fight Night artwork.png" alt="Championship Fight Night" />
+            </div>
+            <div class="event-body">
+              <span class="event-meta">Sat, 9:00 PM • Sports</span>
+              <h3>Championship Fight Night</h3>
+              <div class="event-footer">
+                <span class="event-price">$24.99</span>
+                <button type="button" class="ticket-action">Remind me</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="event-card" data-event-category="concerts">
+            <div class="event-thumb-wrap">
+              <img src="Afrobeats_ The Encore artwork.png" alt="Afrobeats: The Encore" />
+            </div>
+            <div class="event-body">
+              <span class="event-meta">Sun, 8:00 PM • Concert</span>
+              <h3>Afrobeats: The Encore</h3>
+              <div class="event-footer">
+                <span class="event-price">$14.99</span>
+                <button type="button" class="ticket-action">Remind me</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="event-card" data-event-category="comedy">
+            <div class="event-thumb-wrap">
+              <img src="Detty Laughs All Stars artwork.png" alt="Nelly Laughs All Stars" />
+            </div>
+            <div class="event-body">
+              <span class="event-meta">Next Fri, 7:30 PM • Comedy</span>
+              <h3>Nelly Laughs All Stars</h3>
+              <div class="event-footer">
+                <span class="event-price">$7.99</span>
+                <button type="button" class="ticket-action">Remind me</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="event-card" data-event-category="concerts">
+            <div class="event-thumb-wrap">
+              <img src="The City Choir_ Live artwork.png" alt="The City Choir: Live" />
+            </div>
+            <div class="event-body">
+              <span class="event-meta">Next Sat, 6:00 PM • Concert</span>
+              <h3>The City Choir: Live</h3>
+              <div class="event-footer">
+                <span class="event-price">$5.99</span>
+                <button type="button" class="ticket-action">Remind me</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="event-card" data-event-category="premieres">
+            <div class="event-thumb-wrap">
+              <img src="Awards Night_ Live artwork.png" alt="Awards Night Live" />
+            </div>
+            <div class="event-body">
+              <span class="event-meta">Next Sun, 8:30 PM • Special</span>
+              <h3>Awards Night Live</h3>
+              <div class="event-footer">
+                <span class="event-price">$9.99</span>
+                <button type="button" class="ticket-action">Remind me</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="event-card" data-event-category="comedy">
+            <div class="event-thumb-wrap">
+              <img src="Comedy Show with Larry J artwork.png" alt="Comedy Show with Kenny J" />
+            </div>
+            <div class="event-body">
+              <span class="event-meta">Fri, 9:00 PM • Comedy</span>
+              <h3>Comedy Show with Kenny J</h3>
+              <div class="event-footer">
+                <span class="event-price">$7.99</span>
+                <button type="button" class="ticket-action">Remind me</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Premium Premieres -->
+      <section class="ppv-section">
+        <div class="ppv-section-head">
+          <h2>Premium premieres</h2>
+        </div>
+
+        <article class="premiere-card" data-event-category="premieres">
+          <img src="Exclusive movie premiere artwork.png" alt="Premiere night + live Q&A" />
+          <div class="premiere-info">
+            <h3>Premiere night + live Q&amp;A</h3>
+            <p>
+              Stream the red-carpet premiere screening live with an exclusive post-show cast and director Q&amp;A session.
+            </p>
+            <div class="premiere-bottom">
+              <span class="event-price">From $12.99</span>
+              <button type="button" class="btn-primary ppv-buy-btn" data-event-id="premiere-night-qa">
+                Purchase premiere access
+              </button>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- 3-Step Ticket Strip -->
+      <section class="steps-strip" aria-label="How pay per view works">
+        <h3>Your event. Your ticket. No extra subscription.</h3>
+        <div class="steps-row">
+          <div class="step-item">
+            <span>01</span>
+            <h4>Choose an event</h4>
+            <p>See the price and access terms before you pay.</p>
+          </div>
+          <div class="step-item">
+            <span>02</span>
+            <h4>Buy access</h4>
+            <p>PPV purchases are separate from your plan.</p>
+          </div>
+          <div class="step-item">
+            <span>03</span>
+            <h4>Watch live</h4>
+            <p>Find your access in My Tickets at showtime.</p>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="sinema-footer">
+    <div class="footer-container">
+      <div class="footer-top">
+        <div class="footer-brand-col">
+          <a href="login.html" class="footer-brand"><img src="logo.png" alt="Sinema" /></a>
+          <p class="footer-tagline">
+            Your daily destination for the latest in entertainment, music, celebrity news, movies and pop culture
+          </p>
+        </div>
+
+        <div class="footer-columns">
+          <div class="footer-col">
+            <h3>Explore</h3>
+            <ul>
+              <li><a href="home.html">Home</a></li>
+              <li><a href="movies.html">Movies</a></li>
+              <li><a href="#feed">Feed</a></li>
+              <li><a href="live.html">Live</a></li>
+              <li><a href="#you">You</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3>Legal</h3>
+            <ul>
+              <li><a href="#privacy">Privacy Police</a></li>
+              <li><a href="#terms">Terms of Use</a></li>
+              <li><a href="#cookies">Cookie Policy</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3>Connect With Us</h3>
+            <ul>
+              <li><a href="#instagram">Instagram</a></li>
+              <li><a href="#facebook">Facebook</a></li>
+              <li><a href="#x">X (Twitter)</a></li>
+              <li><a href="#tiktok">TikTok</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3>Contact</h3>
+            <ul>
+              <li><a href="tel:+2349024529401">+234 902-452-9401</a></li>
+              <li><a href="tel:+2349072811961">+234 9072 811 961</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-newsletter">
+        <h3>Stay Updated</h3>
+        <p>Get the latest entertainment news and updates delivered to your inbox</p>
+        <form class="newsletter-form" id="newsletterForm">
+          <input type="email" id="newsletterEmail" placeholder="Enter your email address" required />
+          <button type="submit" class="subscribe-btn">Suscribe</button>
+        </form>
+        <p class="newsletter-feedback" id="newsletterFeedback" hidden></p>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 Entertainment. ALL rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="i18n.js"></script>
+  <script src="live.js"></script>
+</body>
+</html>

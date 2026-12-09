@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SINEMA — Explore the Community</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="stylesheet" href="feed.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-left">
+      <a href="home.html" class="brand"><img src="logo.png" alt="SINEMA" /></a>
+    </div>
+
+    <nav class="nav-links" id="primaryNavigation" aria-label="Primary navigation">
+      <a href="home.html">HOME</a>
+      <a href="movies.html">MOVIES</a>
+      <a href="feed.html" class="active" aria-current="page">FEED</a>
+      <a href="live.html">LIVE</a>
+      <a href="you.html">YOU</a>
+    </nav>
+
+    <div class="topbar-right">
+      <div class="search-bar">
+        <button id="searchToggle" class="search-toggle" type="button" aria-label="Open search" aria-expanded="false" aria-controls="contentSearch">
+          <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+        </button>
+        <input id="contentSearch" type="search" placeholder="Search titles" aria-label="Search titles" tabindex="-1" />
+      </div>
+      <span class="user-greeting">Hi, Favour</span>
+      <button
+        id="navToggle"
+        class="nav-toggle"
+        type="button"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="primaryNavigation"
+      >
+        <i class="fa-solid fa-bars" aria-hidden="true"></i>
+      </button>
+    </div>
+  </header>
+
+  <main class="feed-main">
+    <div class="feed-header">
+      <h1>Explore the Community</h1>
+      <p class="feed-intro">
+        Trailers, scene highlights, behind-the-scenes footage and interviews from the films<br class="desktop-break" />
+        and series you love.
+      </p>
+      <div class="feed-filters" role="group" aria-label="Community categories">
+        <button type="button" class="filter-pill active" aria-pressed="true" data-feed-cat="all">For You</button>
+        <button type="button" class="filter-pill" aria-pressed="false" data-feed-cat="trending">Trending</button>
+        <button type="button" class="filter-pill" aria-pressed="false" data-feed-cat="movies">Movies</button>
+        <button type="button" class="filter-pill" aria-pressed="false" data-feed-cat="tv">TV Shows</button>
+        <button type="button" class="filter-pill" aria-pressed="false" data-feed-cat="behind">Behind the Scenes</button>
+        <button type="button" class="filter-pill" aria-pressed="false" data-feed-cat="entertainment">Entertainment</button>
+      </div>
+    </div>
+
+    <section class="feed-hero-grid">
+      <article class="spotlight-card">
+        <div class="spotlight-media">
+          <img src="Blackwidow.png" alt="Black Widow: Inside the Final Fight" />
+          <span class="media-label">Trending #1</span>
+          <button type="button" class="play-circle-btn" aria-label="Play spotlight video">
+            <i class="fa-solid fa-play" aria-hidden="true"></i>
+          </button>
+          <span class="video-duration">3:12</span>
+        </div>
+        <div class="spotlight-info">
+          <span class="spotlight-tag">Trending now</span>
+          <h2>BLACK WIDOW: INSIDE THE FINAL FIGHT</h2>
+          <p>
+            The stunt team and cast break down the rooftop showdown, from choreography to the last take.
+          </p>
+          <div class="spotlight-creator">
+            <img src="marvel.png" alt="" />
+            <span>Marvel Studios · 5.8M views · 1 day ago</span>
+          </div>
+          <div class="spotlight-actions">
+            <button type="button" class="btn-primary">Watch now</button>
+            <button type="button" class="btn-secondary">Save to My List</button>
+          </div>
+        </div>
+      </article>
+
+      <aside class="trending-sidebar" aria-label="Trending movies and shows">
+        <h3>Trending movies and shows</h3>
+        <ol class="trending-list">
+          <li>
+            <span class="trend-rank">1</span>
+            <img src="Blackwidow.png" alt="Black Widow" />
+            <div>
+              <strong>Black Widow</strong>
+              <span>2025 · Action</span>
+            </div>
+          </li>
+          <li>
+            <span class="trend-rank">2</span>
+            <img src="Frame 18 (2).png" alt="Squid Game 3" />
+            <div>
+              <strong>Squid Game 3</strong>
+              <span>Series · Thriller</span>
+            </div>
+          </li>
+          <li>
+            <span class="trend-rank">3</span>
+            <img src="Frame 17.png" alt="The Last of Us" />
+            <div>
+              <strong>The Last of Us</strong>
+              <span>Series · Drama</span>
+            </div>
+          </li>
+        </ol>
+      </aside>
+    </section>
+
+    <!-- Latest from Creators -->
+    <section class="creators-section">
+      <h2>Latest from creators</h2>
+
+      <div class="creators-grid">
+        <article class="creator-card" data-feed-cat="movies trending">
+          <div class="creator-thumb">
+            <img src="Dune 2 Film Poster.jpeg" alt="Dune: Part Two — Final Trailer" />
+            <span class="creator-label">Trailer</span>
+            <button type="button" class="mini-play" aria-label="Play Dune: Part Two final trailer">
+              <i class="fa-solid fa-play" aria-hidden="true"></i>
+            </button>
+            <span class="video-duration">2:34</span>
+          </div>
+          <div class="creator-body">
+            <span class="creator-avatar avatar-plum" aria-hidden="true"><i class="fa-solid fa-user-astronaut"></i></span>
+            <div class="creator-copy">
+              <h3>Dune: Part Two — Final Trailer</h3>
+              <p>Paul Atreides unites with the Fremen as war closes in on Arrakis.</p>
+              <div class="creator-meta">Warner Bros. · 4.2M views · 2 days ago</div>
+              <div class="creator-stats">
+                <span><i class="fa-regular fa-heart" aria-hidden="true"></i> 182K</span>
+                <span><i class="fa-regular fa-comment" aria-hidden="true"></i> 9.4K</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="creator-card" data-feed-cat="movies behind">
+          <div class="creator-thumb">
+            <img src="Frame 20.png" alt="Dune sandworm ride scene" />
+            <span class="creator-label">Scene</span>
+            <button type="button" class="mini-play" aria-label="Play The Sandworm Ride scene breakdown">
+              <i class="fa-solid fa-play" aria-hidden="true"></i>
+            </button>
+            <span class="video-duration">8:12</span>
+          </div>
+          <div class="creator-body">
+            <span class="creator-avatar avatar-blue" aria-hidden="true"><i class="fa-solid fa-user-ninja"></i></span>
+            <div class="creator-copy">
+              <h3>The Sandworm Ride: Scene Breakdown</h3>
+              <p>How the VFX team built the most talked-about sequence of the year.</p>
+              <div class="creator-meta">FilmCraft · 1.8M views · 5 hours ago</div>
+              <div class="creator-stats">
+                <span><i class="fa-regular fa-heart" aria-hidden="true"></i> 84K</span>
+                <span><i class="fa-regular fa-comment" aria-hidden="true"></i> 3.1K</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="creator-card" data-feed-cat="tv behind">
+          <div class="creator-thumb">
+            <img src="Frame 18 (2).png" alt="Squid Game cast on set" />
+            <span class="creator-label">Behind the Scenes</span>
+            <button type="button" class="mini-play" aria-label="Play Squid Game cast behind-the-scenes">
+              <i class="fa-solid fa-play" aria-hidden="true"></i>
+            </button>
+            <span class="video-duration">11:05</span>
+          </div>
+          <div class="creator-body">
+            <span class="creator-avatar avatar-coral" aria-hidden="true"><i class="fa-solid fa-user-tie"></i></span>
+            <div class="creator-copy">
+              <h3>On Set With the Squid Game Cast</h3>
+              <p>Final-season cast share unseen moments from the last week of shooting.</p>
+              <div class="creator-meta">Netflix Crew · 3.6M views · 1 day ago</div>
+              <div class="creator-stats">
+                <span><i class="fa-regular fa-heart" aria-hidden="true"></i> 141K</span>
+                <span><i class="fa-regular fa-comment" aria-hidden="true"></i> 7.8K</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="creator-card" data-feed-cat="movies behind entertainment">
+          <div class="creator-thumb">
+            <img src="Afrobeats Live_ Lagos artwork.png" alt="Lagos city and entertainment production" />
+            <span class="creator-label">Behind the Scenes</span>
+            <button type="button" class="mini-play" aria-label="Play Building Lagos on Screen production design">
+              <i class="fa-solid fa-play" aria-hidden="true"></i>
+            </button>
+            <span class="video-duration">6:30</span>
+          </div>
+          <div class="creator-body">
+            <span class="creator-avatar avatar-teal" aria-hidden="true"><i class="fa-solid fa-user-secret"></i></span>
+            <div class="creator-copy">
+              <h3>Building Lagos on Screen: Production Design</h3>
+              <p>Inside the sets and street scenes behind this year's crime thriller.</p>
+              <div class="creator-meta">Cinema Studio · 340K views · 6 days ago</div>
+              <div class="creator-stats">
+                <span><i class="fa-regular fa-heart" aria-hidden="true"></i> 14K</span>
+                <span><i class="fa-regular fa-comment" aria-hidden="true"></i> 880</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="creator-card" data-feed-cat="movies entertainment">
+          <div class="creator-thumb">
+            <img src="Frame 27.png" alt="Zendaya as Chani in Dune: Part Two" />
+            <span class="creator-label">Interview</span>
+            <button type="button" class="mini-play" aria-label="Play Zendaya interview">
+              <i class="fa-solid fa-play" aria-hidden="true"></i>
+            </button>
+            <span class="video-duration">14:48</span>
+          </div>
+          <div class="creator-body">
+            <span class="creator-avatar avatar-gold" aria-hidden="true"><i class="fa-solid fa-user-astronaut"></i></span>
+            <div class="creator-copy">
+              <h3>Zendaya on Playing Chani</h3>
+              <p>A candid conversation about preparation, pressure and the desert.</p>
+              <div class="creator-meta">Cinema Talks · 920K views · 3 days ago</div>
+              <div class="creator-stats">
+                <span><i class="fa-regular fa-heart" aria-hidden="true"></i> 38K</span>
+                <span><i class="fa-regular fa-comment" aria-hidden="true"></i> 2.2K</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="creator-card" data-feed-cat="movies trending entertainment">
+          <div class="creator-thumb">
+            <img src="Exclusive movie premiere artwork.png" alt="Movie stars at a premiere" />
+            <span class="creator-label">News</span>
+            <button type="button" class="mini-play" aria-label="Play Oscar race news">
+              <i class="fa-solid fa-play" aria-hidden="true"></i>
+            </button>
+            <span class="video-duration">3:20</span>
+          </div>
+          <div class="creator-body">
+            <span class="creator-avatar avatar-rose" aria-hidden="true"><i class="fa-solid fa-user-ninja"></i></span>
+            <div class="creator-copy">
+              <h3>Oscar Race: Who Is Leading Right Now?</h3>
+              <p>Our critics weigh in on the strongest contenders this awards season.</p>
+              <div class="creator-meta">Cinema News · 610K views · 8 hours ago</div>
+              <div class="creator-stats">
+                <span><i class="fa-regular fa-heart" aria-hidden="true"></i> 21K</span>
+                <span><i class="fa-regular fa-comment" aria-hidden="true"></i> 1.6K</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="creator-card" data-feed-cat="tv trending">
+          <div class="creator-thumb">
+            <img src="Frame 17.png" alt="A lone figure in a forest" />
+            <span class="creator-label">Trending</span>
+            <button type="button" class="mini-play" aria-label="Play The Last of Us episode moment">
+              <i class="fa-solid fa-play" aria-hidden="true"></i>
+            </button>
+            <span class="video-duration">1:12</span>
+          </div>
+          <div class="creator-body">
+            <span class="creator-avatar avatar-indigo" aria-hidden="true"><i class="fa-solid fa-user-tie"></i></span>
+            <div class="creator-copy">
+              <h3>The Last of Us: Episode Moment Everyone Replays</h3>
+              <p>Fans rewatch the scene that broke the internet — here is why it works.</p>
+              <div class="creator-meta">Cinema Clips · 2.4M views · 12 hours ago</div>
+              <div class="creator-stats">
+                <span><i class="fa-regular fa-heart" aria-hidden="true"></i> 98K</span>
+                <span><i class="fa-regular fa-comment" aria-hidden="true"></i> 5.4K</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="creator-card" data-feed-cat="movies behind entertainment">
+          <div class="creator-thumb">
+            <img src="Afrobeats Live_ Lagos artwork.png" alt="Lagos entertainment production" />
+            <span class="creator-label">Behind the Scenes</span>
+            <button type="button" class="mini-play" aria-label="Play Building Lagos production design">
+              <i class="fa-solid fa-play" aria-hidden="true"></i>
+            </button>
+            <span class="video-duration">6:30</span>
+          </div>
+          <div class="creator-body">
+            <span class="creator-avatar avatar-mint" aria-hidden="true"><i class="fa-solid fa-user-secret"></i></span>
+            <div class="creator-copy">
+              <h3>Building Lagos on Screen: Production Design</h3>
+              <p>Inside the sets and street scenes behind this year's crime thriller.</p>
+              <div class="creator-meta">Cinema Studio · 340K views · 6 days ago</div>
+              <div class="creator-stats">
+                <span><i class="fa-regular fa-heart" aria-hidden="true"></i> 14K</span>
+                <span><i class="fa-regular fa-comment" aria-hidden="true"></i> 880</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="creator-card" data-feed-cat="movies entertainment">
+          <div class="creator-thumb">
+            <img src="Live film conversation.png" alt="Nollywood director in conversation" />
+            <span class="creator-label">Interview</span>
+            <button type="button" class="mini-play" aria-label="Play Nollywood director interview">
+              <i class="fa-solid fa-play" aria-hidden="true"></i>
+            </button>
+            <span class="video-duration">9:41</span>
+          </div>
+          <div class="creator-body">
+            <span class="creator-avatar avatar-coral" aria-hidden="true"><i class="fa-solid fa-user-astronaut"></i></span>
+            <div class="creator-copy">
+              <h3>Nollywood Up Close: Directing a Box Office Hit</h3>
+              <p>A veteran director on budgets, casting and building a franchise.</p>
+              <div class="creator-meta">Nollywood Weekly · 480K views · 2 days ago</div>
+              <div class="creator-stats">
+                <span><i class="fa-regular fa-heart" aria-hidden="true"></i> 27K</span>
+                <span><i class="fa-regular fa-comment" aria-hidden="true"></i> 1.9K</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="creator-card" data-feed-cat="tv trending">
+          <div class="creator-thumb">
+            <img src="10.png" alt="A mysterious figure in a wooded setting" />
+            <span class="creator-label">Trailer</span>
+            <button type="button" class="mini-play" aria-label="Play Alice in Borderland season 3 teaser">
+              <i class="fa-solid fa-play" aria-hidden="true"></i>
+            </button>
+            <span class="video-duration">1:58</span>
+          </div>
+          <div class="creator-body">
+            <span class="creator-avatar avatar-blue" aria-hidden="true"><i class="fa-solid fa-user-ninja"></i></span>
+            <div class="creator-copy">
+              <h3>Alice in Borderland: Season 3 Teaser</h3>
+              <p>The games return with higher stakes and a deadlier set of rules.</p>
+              <div class="creator-meta">Netflix Asia · 1.3M views · 4 days ago</div>
+              <div class="creator-stats">
+                <span><i class="fa-regular fa-heart" aria-hidden="true"></i> 58K</span>
+                <span><i class="fa-regular fa-comment" aria-hidden="true"></i> 3.7K</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="creator-card" data-feed-cat="movies behind entertainment">
+          <div class="creator-thumb">
+            <img src="Afrobeats Live_ Lagos artwork.png" alt="Lagos entertainment production" />
+            <span class="creator-label">Behind the Scenes</span>
+            <button type="button" class="mini-play" aria-label="Play Building Lagos production design">
+              <i class="fa-solid fa-play" aria-hidden="true"></i>
+            </button>
+            <span class="video-duration">6:30</span>
+          </div>
+          <div class="creator-body">
+            <span class="creator-avatar avatar-plum" aria-hidden="true"><i class="fa-solid fa-user-tie"></i></span>
+            <div class="creator-copy">
+              <h3>Building Lagos on Screen: Production Design</h3>
+              <p>Inside the sets and street scenes behind this year's crime thriller.</p>
+              <div class="creator-meta">Cinema Studio · 340K views · 6 days ago</div>
+              <div class="creator-stats">
+                <span><i class="fa-regular fa-heart" aria-hidden="true"></i> 14K</span>
+                <span><i class="fa-regular fa-comment" aria-hidden="true"></i> 880</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="creator-card" data-feed-cat="movies behind entertainment">
+          <div class="creator-thumb">
+            <img src="Afrobeats Live_ Lagos artwork.png" alt="Lagos entertainment production" />
+            <span class="creator-label">Behind the Scenes</span>
+            <button type="button" class="mini-play" aria-label="Play Building Lagos production design">
+              <i class="fa-solid fa-play" aria-hidden="true"></i>
+            </button>
+            <span class="video-duration">6:30</span>
+          </div>
+          <div class="creator-body">
+            <span class="creator-avatar avatar-gold" aria-hidden="true"><i class="fa-solid fa-user-secret"></i></span>
+            <div class="creator-copy">
+              <h3>Building Lagos on Screen: Production Design</h3>
+              <p>Inside the sets and street scenes behind this year's crime thriller.</p>
+              <div class="creator-meta">Cinema Studio · 340K views · 6 days ago</div>
+              <div class="creator-stats">
+                <span><i class="fa-regular fa-heart" aria-hidden="true"></i> 14K</span>
+                <span><i class="fa-regular fa-comment" aria-hidden="true"></i> 880</span>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="watchlist-callout">
+      <div>
+        <h3>Good movies are better together.</h3>
+        <p>Discover more reviews, recommendations and conversations in Feed.</p>
+      </div>
+      <a href="live.html" class="btn-secondary">Explore Live</a>
+    </section>
+  </main>
+
+  <footer class="sinema-footer">
+    <div class="footer-container">
+      <div class="footer-top">
+        <div class="footer-brand-col">
+          <a href="home.html" class="footer-brand"><img src="logo.png" alt="SINEMA" /></a>
+          <p class="footer-tagline">
+            Your daily destination for the latest in entertainment, music, celebrity news, movies and pop culture
+          </p>
+        </div>
+
+        <div class="footer-columns">
+          <div class="footer-col">
+            <h3>Explore</h3>
+            <ul>
+              <li><a href="home.html">Home</a></li>
+              <li><a href="movies.html">Movies</a></li>
+              <li><a href="feed.html">Feed</a></li>
+              <li><a href="live.html">Live</a></li>
+              <li><a href="you.html">You</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3>Legal</h3>
+            <ul>
+              <li><a href="#privacy">Privacy Police</a></li>
+              <li><a href="#terms">Terms of Use</a></li>
+              <li><a href="#cookies">Cookie Policy</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3>Connect With Us</h3>
+            <ul>
+              <li><a href="#instagram">Instagram</a></li>
+              <li><a href="#facebook">Facebook</a></li>
+              <li><a href="#x">X (Twitter)</a></li>
+              <li><a href="#tiktok">TikTok</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3>Contact</h3>
+            <ul>
+              <li><a href="tel:+234013422345">+234 01342-2345</a></li>
+              <li><a href="tel:+2349072811961">+234 9072-811-961</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-newsletter">
+        <h3>Stay Updated</h3>
+        <p>Get the latest entertainment news and updates delivered to your inbox</p>
+        <form class="newsletter-form" id="newsletterForm">
+          <input type="email" id="newsletterEmail" placeholder="Enter your email address" required />
+          <button type="submit" class="subscribe-btn">Suscribe</button>
+        </form>
+        <p class="newsletter-feedback" id="newsletterFeedback" hidden></p>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 Entertainment. ALL rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="i18n.js"></script>
+  <script src="feed.js"></script>
+</body>
+</html>

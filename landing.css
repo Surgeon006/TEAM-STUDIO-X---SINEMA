@@ -536,28 +536,62 @@ body {
     grid-template-columns: 1fr;
   }
 
+  .newsletter-form {
+    align-items: center;
+  }
+
+  .newsletter-form input[type="email"] {
+    min-width: 0;
+    max-width: none;
+    padding: 0.8rem 0.75rem;
+    font-size: 0.95rem;
+  }
+
+  .subscribe-btn {
+    flex: 0 0 auto;
+    padding: 0.72rem 0.8rem;
+    font-size: 0.76rem;
+    white-space: nowrap;
+  }
+
   .footer-columns {
     grid-template-columns: repeat(2, 1fr);
   }
 }
 
 @media (max-width: 640px) {
+  .hero-backdrop {
+    background-image: none;
+  }
+
   .hero-section {
-    padding: 1.25rem 1.25rem 4rem;
+    min-height: 0;
+    justify-content: flex-start;
+    padding: 1.25rem 1.25rem;
+    background-image:
+      linear-gradient(rgba(8, 8, 10, 0.5), rgba(8, 8, 10, 0.5)),
+      url("hero.png");
+    background-position: center, center top;
+    background-repeat: no-repeat, no-repeat;
+    background-size: cover, 100% 100%;
+  }
+
+  .arc-divider {
+    display: none;
   }
 
   .hero-content h1 {
     font-size: 1.9rem;
   }
 
-  .hero-email-form,
-  .newsletter-form {
+  .hero-email-form {
     flex-direction: column;
     align-items: stretch;
   }
 
-  .newsletter-form input[type="email"] {
-    max-width: none;
+  .btn-get-started {
+    justify-content: center;
+    text-align: center;
   }
 
   .landing-main,

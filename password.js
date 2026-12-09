@@ -40,6 +40,9 @@ if (confirmationForm) {
       confirmationEmailInput.setCustomValidity("");
       confirmedEmailEl.textContent = confirmedEmail;
       confirmationBanner.hidden = false;
+      window.setTimeout(() => {
+        window.location.href = "new-password.html";
+      }, 2000);
     });
   }
 }
